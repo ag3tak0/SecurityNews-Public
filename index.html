@@ -134,19 +134,19 @@
     </div>
     
       <div class="coverage" aria-label="Publication coverage">
-        <span>Collection window <b>2026/11/23 17:15 - 2026/11/30 17:15 JST</b></span>
-        <span>Article dates <b>2026/11/23 - 2026/11/30 JST</b></span>
+        <span>Collection window <b>2026/11/25 01:02 - 2026/12/02 01:02 JST</b></span>
+        <span>Article dates <b>2026/11/25 - 2026/12/02 JST</b></span>
         <span>Retention <b>Last 7 days</b></span>
-        <span>Generated <b>2026/11/30 17:15 JST</b></span>
-        <span>Published items <b>114</b></span>
+        <span>Generated <b>2026/12/02 01:02 JST</b></span>
+        <span>Published items <b>112</b></span>
       </div>
     
     <section class="metrics" aria-label="Threat metrics">
-      <div class="metric"><b>75</b><span>Critical</span></div>
-      <div class="metric"><b>27</b><span>High priority</span></div>
-      <div class="metric"><b>12</b><span>With IOC evidence</span></div>
+      <div class="metric"><b>69</b><span>Critical</span></div>
+      <div class="metric"><b>32</b><span>High priority</span></div>
+      <div class="metric"><b>7</b><span>With IOC evidence</span></div>
       <div class="metric"><b>19</b><span>Japan / Asia relevant</span></div>
-      <div class="metric"><b>159</b><span>Valid sources</span></div>
+      <div class="metric"><b>155</b><span>Valid sources</span></div>
     </section>
   </header>
 
@@ -154,7 +154,7 @@
     <section class="toolbar" aria-label="Threat filters">
       <div class="workspace-head">
         <div class="workspace-status">
-          <span class="result-count" id="resultCount">114 intelligence items</span>
+          <span class="result-count" id="resultCount">112 intelligence items</span>
         </div>
         <button class="clear-button" id="clearFilters" type="button">Reset filters</button>
       </div>
@@ -170,7 +170,6 @@
         <select id="confidenceFilter"><option value="">All confidence</option><option>High</option><option>Medium</option><option>Low</option></select>
         <select id="typeFilter"><option value="">All source types</option><option value="Government">Government</option>
 <option value="News">News</option>
-<option value="Product Security">Product Security</option>
 <option value="Research">Research</option>
 <option value="Vendor">Vendor</option></select>
         <select id="sortOrder"><option value="priority">Sort: Priority</option><option value="focus">Sort: Campaign/APT focus</option><option value="newest">Sort: Newest</option><option value="confidence">Sort: Confidence</option><option value="soc">Sort: SOC value</option></select>
@@ -178,6 +177,98 @@
     </section>
 
     <section class="article-grid" id="articles">
+            <article class="threat-card priority-critical"
+              data-source="piyolog"
+              data-country="Japan"
+              data-type="Vendor"
+              data-topics="Cloud Security, Microsoft, Vulnerability, Exploit, Cloud"
+              data-priority="Critical"
+              data-confidence="High"
+              data-japan="Medium"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW Japan/Asia"
+              data-priority-score="100"
+              data-soc-score="100"
+              data-confidence-score="100"
+              data-focus-rank="5"
+              data-date="1796090864">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://piyolog.hatenadiary.jp/">piyolog</a>
+                </div>
+                <h2><a href="https://piyolog.hatenadiary.jp/entry/2026/12/01/110744" target="_blank" rel="noopener noreferrer">米空軍のクラウド基盤「Cloud One」への不正侵入についてまとめてみた</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>100</b>Priority</span>
+                  <span><b>100</b>SOC value</span>
+                  <span><b>100</b>Confidence</span>
+                  <span><b>60</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Vulnerability</span><span class="tag">Exploit</span><span class="tag">Threat Actor</span><span class="tag">Threat Intel</span><span class="tag">Cloud</span><span class="topic">Cloud Security</span><span class="topic">Microsoft</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span><span class="topic">Cloud</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, EN critical sector, JA attack activity, JA active exploit/PoC/zero-day, JA detection/analysis, JA critical sector, campaign priority, coherent attack event, target and impact context, detection evidence context, vulnerability exploitation context, Japan source, critical sector, primary references 1</span>
+                  <span>Japan · Vendor · Primary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://piyolog.hatenadiary.jp/entry/2026/12/01/110744">Primary source · piyolog</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-critical"
+              data-source="SOCRadar Blog"
+              data-country="Global"
+              data-type="Research"
+              data-topics="AI Security"
+              data-priority="Critical"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="yes"
+              data-apt="no"
+              data-search-tags="Action NOW IOC"
+              data-priority-score="100"
+              data-soc-score="100"
+              data-confidence-score="100"
+              data-focus-rank="5"
+              data-date="1796038174">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/11/30</time>
+                  </div>
+                  <a class="source" href="https://socradar.io/blog/">SOCRadar Blog</a>
+                </div>
+                <h2><a href="https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/" target="_blank" rel="noopener noreferrer">AI Agents Compromised Payment Processors: 737,793 Cards Breached</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>100</b>Priority</span>
+                  <span><b>100</b>SOC value</span>
+                  <span><b>100</b>Confidence</span>
+                  <span><b>29</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  <a class="indicator" href="iocs.html">IOC 13 · IPv4, SHA256</a>
+                </div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Research</span><span class="tag">IOC</span><span class="tag">Threat Actor</span><span class="tag">AI Security</span><span class="topic">AI Security</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, EN IOC/detection/hunting, campaign priority, IOC 13, coherent attack event, target and impact context, primary references 1</span>
+                  <span>Global · Research · Primary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/">Primary source · SOCRadar Blog</a></div>
+              </div>
+            </article>
+            
+
             <article class="threat-card priority-critical"
               data-source="SOCRadar Blog"
               data-country="Global"
@@ -501,47 +592,47 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="Cyble"
-              data-country="Singapore"
-              data-type="Vendor"
-              data-topics="Active Directory, Linux, Microsoft, VMware, Vulnerability, Zero-Day, APT, Cloud, Identity"
+              data-source="Canon MJ ESET Security"
+              data-country="Japan"
+              data-type="Research"
+              data-topics="Linux, Supply Chain, VMware, Malware, Vulnerability, Exploit, Data Breach, AI Security"
               data-priority="Critical"
               data-confidence="High"
-              data-japan="Regional"
-              data-ioc="yes"
-              data-apt="yes"
-              data-search-tags="Action NOW IOC Japan/Asia APT"
+              data-japan="High"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW Japan/Asia"
               data-priority-score="100"
               data-soc-score="100"
-              data-confidence-score="100"
-              data-focus-rank="6"
-              data-date="1795507613">
+              data-confidence-score="95"
+              data-focus-rank="5"
+              data-date="1796050800">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://cyble.com/blog/category/threat-actor/">Cyble</a>
+                  <a class="source" href="https://eset-info.canon-its.jp/malware_info/">Canon MJ ESET Security</a>
                 </div>
-                <h2><a href="https://cyble.com/blog/cve-2026-123890-vcenter-zero-day-patching/" target="_blank" rel="noopener noreferrer">Patching vCenter Zero-Day Is Only Step One</a></h2>
+                <h2><a href="https://eset-info.canon-its.jp/malware_info/special/detail/261201.html" target="_blank" rel="noopener noreferrer">重大な脆弱性が相次いだ「サイバーセキュリティブラックウィーク」から学ぶ脅威の見極め方</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>100</b>Priority</span>
                   <span><b>100</b>SOC value</span>
-                  <span><b>100</b>Confidence</span>
-                  <span><b>23</b>Context</span>
-                  <span><b>6</b>APT / targeted campaign</span>
+                  <span><b>95</b>Confidence</span>
+                  <span><b>60</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
                   <span><b>1</b>Primary</span>
-                  <a class="indicator" href="iocs.html">IOC 2 · IPv4</a>
+                  
                 </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Vulnerability</span><span class="tag">Zero-Day</span><span class="tag">Patch</span><span class="tag">APT</span><span class="topic">Active Directory</span><span class="topic">Linux</span><span class="topic">Microsoft</span><span class="topic">VMware</span><span class="topic">Vulnerability</span><span class="topic">Zero-Day</span></div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Malware</span><span class="tag">Vulnerability</span><span class="tag">Exploit</span><span class="tag">Threat Actor</span><span class="topic">Linux</span><span class="topic">Supply Chain</span><span class="topic">VMware</span><span class="topic">Malware</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span></div>
                 <div class="evidence">
-                  <span>focus: APT / targeted campaign, EN attack activity, EN active exploit/PoC/zero-day, EN detection/analysis, EN targeted/APT/state-backed, APT/campaign priority, IOC 2, target and impact context, detection evidence context, primary references 1</span>
-                  <span>Singapore · Vendor · Primary</span>
+                  <span>focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, EN Japan/Asia relevance, JA attack activity, JA active exploit/PoC/zero-day, JA detection/analysis, JA critical sector, campaign priority, coherent attack event, target and impact context, vulnerability exploitation context, Japan related, critical sector, primary references 1</span>
+                  <span>Japan · Research · Primary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://cyble.com/blog/cve-2026-123890-vcenter-zero-day-patching/">Primary source · Cyble</a></div>
+                <div class="card-links"><a class="primary-link" href="https://eset-info.canon-its.jp/malware_info/special/detail/261201.html">Primary source · Canon MJ ESET Security</a></div>
               </div>
             </article>
             
@@ -596,6 +687,98 @@
               data-source="The HackersNews"
               data-country="United States"
               data-type="News"
+              data-topics="Vulnerability, Exploit"
+              data-priority="Critical"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="100"
+              data-soc-score="100"
+              data-confidence-score="92"
+              data-focus-rank="5"
+              data-date="1796101824">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
+                </div>
+                <h2><a href="https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html" target="_blank" rel="noopener noreferrer">Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>100</b>Priority</span>
+                  <span><b>100</b>SOC value</span>
+                  <span><b>92</b>Confidence</span>
+                  <span><b>59</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>4</b>Refs</span>
+                  <span><b>2</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Vulnerability</span><span class="tag">Exploit</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, campaign priority, coherent attack event, target and impact context, vulnerability exploitation context, compound vulnerability exploit impact detection context, indicator context, reported by 4 sources, primary references 2</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog">Primary source · CISA</a><span class="related">Also reported by Security Affairs</span></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-critical"
+              data-source="The Cyber Express"
+              data-country="Global"
+              data-type="News"
+              data-topics="AI Security, Zero-Day"
+              data-priority="Critical"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="100"
+              data-soc-score="100"
+              data-confidence-score="83"
+              data-focus-rank="5"
+              data-date="1796109108">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://thecyberexpress.com/">The Cyber Express</a>
+                </div>
+                <h2><a href="https://thecyberexpress.com/fbi-countershift-6-ways-to-defend/" target="_blank" rel="noopener noreferrer">FBI Launches Countershift as Attackers Reach Privileged Access in Under Three Hours</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>100</b>Priority</span>
+                  <span><b>100</b>SOC value</span>
+                  <span><b>83</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>2</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">AI Security</span><span class="tag">Threat Intel</span><span class="tag">Zero-Day</span><span class="tag">Incident Response</span><span class="topic">AI Security</span><span class="topic">Zero-Day</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, EN active exploit/PoC/zero-day, EN critical sector, campaign priority, coherent attack event, target and impact context, critical sector, primary references 2</span>
+                  <span>Global · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://www.fbi.gov/investigate/cyber/countershift">Primary source · fbi.gov</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-critical"
+              data-source="The HackersNews"
+              data-country="United States"
+              data-type="News"
               data-topics="Malware, APT"
               data-priority="Critical"
               data-confidence="High"
@@ -634,52 +817,6 @@
                   <span>United States · News · Secondary</span>
                 </div>
                 <div class="card-links"><a class="primary-link" href="https://unit42.paloaltonetworks.com/web3-cloud-supply-chain-attacks/">Primary source · Unit42</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="SecurityWeek"
-              data-country="United States"
-              data-type="News"
-              data-topics="Data Breach"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="High"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW Japan/Asia"
-              data-priority-score="100"
-              data-soc-score="100"
-              data-confidence-score="81"
-              data-focus-rank="5"
-              data-date="1795521021">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://www.securityweek.com/">SecurityWeek</a>
-                </div>
-                <h2><a href="https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/" target="_blank" rel="noopener noreferrer">1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>100</b>Priority</span>
-                  <span><b>100</b>SOC value</span>
-                  <span><b>81</b>Confidence</span>
-                  <span><b>26</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>3</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Data Breach</span><span class="topic">Data Breach</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, EN Japan/Asia relevance, EN critical sector, campaign priority, coherent attack event, target and impact context, Japan related, critical sector, primary references 3</span>
-                  <span>United States · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://www.kepco.co.kr/home/media/newsroom/pr/boardView.do?boardMngNo=15&amp;boardNo=3197">Primary source · kepco.co.kr</a></div>
               </div>
             </article>
             
@@ -826,44 +963,44 @@
               data-source="The Cyber Express"
               data-country="Global"
               data-type="News"
-              data-topics="Microsoft, Network Edge, Ransomware, Supply Chain, Phishing, Data Breach, AI Security"
+              data-topics="Network Edge, AI Security, Vulnerability"
               data-priority="Critical"
               data-confidence="High"
-              data-japan="High"
+              data-japan="None"
               data-ioc="no"
               data-apt="no"
-              data-search-tags="Action NOW Japan/Asia"
+              data-search-tags="Action NOW"
               data-priority-score="100"
               data-soc-score="100"
-              data-confidence-score="76"
+              data-confidence-score="75"
               data-focus-rank="5"
-              data-date="1795506154">
+              data-date="1796102357">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
                   <a class="source" href="https://thecyberexpress.com/">The Cyber Express</a>
                 </div>
-                <h2><a href="https://thecyberexpress.com/nvidia-cyberattack-data-breach-the-gentlemen/" target="_blank" rel="noopener noreferrer">NVIDIA Investigates Possible Third-Party Breach After Ransomware Group Threat</a></h2>
+                <h2><a href="https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/" target="_blank" rel="noopener noreferrer">Canada Says Hackers Using AI Tools Breached Its Export Controls System</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>100</b>Priority</span>
                   <span><b>100</b>SOC value</span>
-                  <span><b>76</b>Confidence</span>
-                  <span><b>28</b>Context</span>
+                  <span><b>75</b>Confidence</span>
+                  <span><b>35</b>Context</span>
                   <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>3</b>Primary</span>
+                  <span><b>2</b>Refs</span>
+                  <span><b>2</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Ransomware</span><span class="tag">Phishing</span><span class="tag">Supply Chain</span><span class="tag">Data Breach</span><span class="topic">Microsoft</span><span class="topic">Network Edge</span><span class="topic">Ransomware</span><span class="topic">Supply Chain</span><span class="topic">Phishing</span><span class="topic">Data Breach</span></div>
+                <div class="labels"><span class="tag">AI Security</span><span class="tag">Threat Intel</span><span class="tag">Vulnerability</span><span class="tag">Threat Actor</span><span class="tag">Network</span><span class="topic">Network Edge</span><span class="topic">AI Security</span><span class="topic">Vulnerability</span></div>
                 <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, EN Japan/Asia relevance, EN critical sector, campaign priority, coherent attack event, target and impact context, indicator context, uncertain reporting, Japan related, critical sector, primary references 3</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, EN detection/analysis, EN critical sector, campaign priority, coherent attack event, target and impact context, detection evidence context, critical sector, reported by 2 sources, primary references 2</span>
                   <span>Global · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://cyble.com/general/data-leak/">Primary source · Cyble</a></div>
+                <div class="card-links"><a class="primary-link" href="https://cyble.com/resources/research-reports/">Primary source · Cyble</a><span class="related">Also reported by Security Affairs</span></div>
               </div>
             </article>
             
@@ -1053,52 +1190,6 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="The HackersNews"
-              data-country="United States"
-              data-type="News"
-              data-topics="Vulnerability, Exploit, Zero-Day, AI Security"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="100"
-              data-soc-score="98"
-              data-confidence-score="86"
-              data-focus-rank="5"
-              data-date="1795500165">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
-                </div>
-                <h2><a href="https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html" target="_blank" rel="noopener noreferrer">Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>100</b>Priority</span>
-                  <span><b>98</b>SOC value</span>
-                  <span><b>86</b>Confidence</span>
-                  <span><b>47</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>5</b>Refs</span>
-                  <span><b>2</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Vulnerability</span><span class="tag">Exploit</span><span class="tag">Zero-Day</span><span class="tag">AI Security</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span><span class="topic">Zero-Day</span><span class="topic">AI Security</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, campaign priority, coherent attack event, target and impact context, vulnerability exploitation context, indicator context, reported by 5 sources, primary references 2</span>
-                  <span>United States · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog">Primary source · CISA</a><span class="related">Also reported by Security Affairs</span></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
               data-source="The Record"
               data-country="United States"
               data-type="News"
@@ -1191,10 +1282,10 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="Help Net Security"
-              data-country="Croatia"
-              data-type="News"
-              data-topics="Data Breach"
+              data-source="Darktrace"
+              data-country="United Kingdom"
+              data-type="Research"
+              data-topics="AI Security"
               data-priority="Critical"
               data-confidence="High"
               data-japan="None"
@@ -1203,81 +1294,127 @@
               data-search-tags="Action NOW"
               data-priority-score="100"
               data-soc-score="97"
-              data-confidence-score="77"
+              data-confidence-score="95"
               data-focus-rank="5"
-              data-date="1795512813">
+              data-date="1795860720">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
+                    <time>2026/11/28</time>
                   </div>
-                  <a class="source" href="https://www.helpnetsecurity.com/">Help Net Security</a>
+                  <a class="source" href="https://www.darktrace.com/blog">Darktrace</a>
                 </div>
-                <h2><a href="https://www.helpnetsecurity.com/2026/11/24/globetopper-breach-gift-cards/" target="_blank" rel="noopener noreferrer">GlobeTopper faces up to $2.5 million in lost revenue after hackers steal $70,000 in gift cards</a></h2>
+                <h2><a href="https://www.darktrace.com/blog/living-off-the-ai-shared-memories-as-a-covert-c2-channel" target="_blank" rel="noopener noreferrer">Living off the AI: How Claude Memory Can Enable Covert C2 Attacks</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>100</b>Priority</span>
                   <span><b>97</b>SOC value</span>
-                  <span><b>77</b>Confidence</span>
-                  <span><b>40</b>Context</span>
+                  <span><b>95</b>Confidence</span>
+                  <span><b>25</b>Context</span>
                   <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
                   <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Data Breach</span><span class="tag">Incident Response</span><span class="tag">Application Security</span><span class="topic">Data Breach</span></div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Detection</span><span class="tag">AI Security</span><span class="topic">AI Security</span></div>
                 <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, EN detection/analysis, campaign priority, coherent attack event, target and impact context, detection evidence context, primary references 1</span>
-                  <span>Croatia · News · Secondary</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, JA attack activity, campaign priority, coherent attack event, indicator context, primary references 1</span>
+                  <span>United Kingdom · Research · Primary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.sec.gov/ix?doc=/Archives/edgar/data/1527702/000166357726000359/iqst8k112026.htm">Primary source · sec.gov</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.darktrace.com/blog/living-off-the-ai-shared-memories-as-a-covert-c2-channel">Primary source · Darktrace</a></div>
               </div>
             </article>
             
 
             <article class="threat-card priority-critical"
-              data-source="Malwarebytes"
+              data-source="CyberScoop"
               data-country="United States"
-              data-type="Vendor"
+              data-type="News"
               data-topics="Malware"
               data-priority="Critical"
               data-confidence="High"
               data-japan="None"
-              data-ioc="yes"
+              data-ioc="no"
               data-apt="no"
-              data-search-tags="Action NOW IOC"
+              data-search-tags="Action NOW"
               data-priority-score="100"
-              data-soc-score="91"
-              data-confidence-score="100"
+              data-soc-score="96"
+              data-confidence-score="78"
               data-focus-rank="5"
-              data-date="1795433739">
+              data-date="1796115600">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/23</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://www.malwarebytes.com/blog">Malwarebytes</a>
+                  <a class="source" href="https://cyberscoop.com/">CyberScoop</a>
                 </div>
-                <h2><a href="https://www.malwarebytes.com/blog/threat-intel/2026/11/oxloader-abuses-dll-hijacking-to-distribute-different-malware-families" target="_blank" rel="noopener noreferrer">OXLoader abuses DLL hijacking to distribute different malware families</a></h2>
+                <h2><a href="https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/" target="_blank" rel="noopener noreferrer">Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>100</b>Priority</span>
-                  <span><b>91</b>SOC value</span>
-                  <span><b>100</b>Confidence</span>
-                  <span><b>18</b>Context</span>
+                  <span><b>96</b>SOC value</span>
+                  <span><b>78</b>Confidence</span>
+                  <span><b>34</b>Context</span>
                   <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  <a class="indicator" href="iocs.html">IOC 13 · Domain, IPv4, MD5</a>
+                  <span><b>2</b>Primary</span>
+                  
                 </div>
                 <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Malware</span><span class="topic">Malware</span></div>
                 <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, EN detection/analysis, campaign priority, IOC 13, coherent attack event, primary references 1</span>
-                  <span>United States · Vendor · Primary</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, EN critical sector, campaign priority, coherent attack event, target and impact context, critical sector, primary references 2</span>
+                  <span>United States · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.malwarebytes.com/blog/threat-intel/2026/11/oxloader-abuses-dll-hijacking-to-distribute-different-malware-families">Primary source · Malwarebytes</a></div>
+                <div class="card-links"><a class="primary-link" href="https://citizenlab.ca/research/surfacing-malware-targeting-azerbaijani-civil-society/">Primary source · citizenlab.ca</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-critical"
+              data-source="Bleeping Computer"
+              data-country="United States"
+              data-type="News"
+              data-topics="Data Breach"
+              data-priority="Critical"
+              data-confidence="High"
+              data-japan="High"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW Japan/Asia"
+              data-priority-score="100"
+              data-soc-score="91"
+              data-confidence-score="76"
+              data-focus-rank="5"
+              data-date="1796134716">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
+                </div>
+                <h2><a href="https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/" target="_blank" rel="noopener noreferrer">Japan&#x27;s largest power company JERA hacked, operations unaffected</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>100</b>Priority</span>
+                  <span><b>91</b>SOC value</span>
+                  <span><b>76</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>3</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Security</span><span class="tag">Data Breach</span><span class="topic">Data Breach</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, EN Japan/Asia relevance, campaign priority, coherent attack event, target and impact context, Japan related, primary references 3</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://security.macnica.co.jp/blog/2026/11/web-incidents2026-oct2.html">Primary source · Macnica Security Research Center</a></div>
               </div>
             </article>
             
@@ -1421,47 +1558,47 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="Bleeping Computer"
+              data-source="SecurityWeek"
               data-country="United States"
               data-type="News"
               data-topics="Data Breach"
               data-priority="Critical"
-              data-confidence="Medium"
+              data-confidence="High"
               data-japan="High"
               data-ioc="no"
               data-apt="no"
               data-search-tags="Action NOW Japan/Asia"
               data-priority-score="100"
-              data-soc-score="87"
-              data-confidence-score="67"
+              data-soc-score="85"
+              data-confidence-score="72"
               data-focus-rank="5"
-              data-date="1795467291">
+              data-date="1796115661">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
+                  <a class="source" href="https://www.securityweek.com/">SecurityWeek</a>
                 </div>
-                <h2><a href="https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/" target="_blank" rel="noopener noreferrer">South Korea’s power giant KEPCO confirms data breach impacting 1.5 million</a></h2>
+                <h2><a href="https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/" target="_blank" rel="noopener noreferrer">Hackers Exfiltrate Data From Japanese Power Giant JERA</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>100</b>Priority</span>
-                  <span><b>87</b>SOC value</span>
-                  <span><b>67</b>Confidence</span>
-                  <span><b>26</b>Context</span>
+                  <span><b>85</b>SOC value</span>
+                  <span><b>72</b>Confidence</span>
+                  <span><b>34</b>Context</span>
                   <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
                   <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Security</span><span class="tag">Threat Actor</span><span class="tag">Data Breach</span><span class="tag">Network</span><span class="topic">Data Breach</span></div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Data Breach</span><span class="topic">Data Breach</span></div>
                 <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, EN Japan/Asia relevance, campaign priority, coherent attack event, target and impact context, Japan related, primary references 1</span>
+                  <span>focus: attack campaign / intrusion, EN Japan/Asia relevance, EN critical sector, campaign priority, coherent attack event, target and impact context, Japan related, critical sector, primary references 1</span>
                   <span>United States · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=&amp;nttId=12664">Primary source · pipc.go.kr</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.jera.co.jp/news/notice/20261130_2616">Primary source · jera.co.jp</a></div>
               </div>
             </article>
             
@@ -1513,6 +1650,52 @@
             
 
             <article class="threat-card priority-critical"
+              data-source="Bleeping Computer"
+              data-country="United States"
+              data-type="News"
+              data-topics=""
+              data-priority="Critical"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="100"
+              data-soc-score="78"
+              data-confidence-score="88"
+              data-focus-rank="5"
+              data-date="1796130488">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
+                </div>
+                <h2><a href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/" target="_blank" rel="noopener noreferrer">CISA orders federal agencies to patch HFS servers by Thursday</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>100</b>Priority</span>
+                  <span><b>78</b>SOC value</span>
+                  <span><b>88</b>Confidence</span>
+                  <span><b>45</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>2</b>Refs</span>
+                  <span><b>2</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Security</span><span class="tag">Patch</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN critical sector, campaign priority, coherent attack event, target and impact context, compound vulnerability exploit impact detection context, indicator context, critical sector, reported by 2 sources, primary references 2</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog">Primary source · CISA</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-critical"
               data-source="Security Affairs"
               data-country="Italy"
               data-type="News"
@@ -1554,52 +1737,6 @@
                   <span>Italy · News · Secondary</span>
                 </div>
                 <div class="card-links"><a class="primary-link" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">Primary source · CISA</a><span class="related">Also reported by The HackersNews</span></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="SOCRadar Blog"
-              data-country="Global"
-              data-type="Research"
-              data-topics="CVE-2026-76466, Cisco, Vulnerability"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="yes"
-              data-apt="no"
-              data-search-tags="Action NOW IOC"
-              data-priority-score="100"
-              data-soc-score="75"
-              data-confidence-score="100"
-              data-focus-rank="5"
-              data-date="1795530548">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://socradar.io/blog/">SOCRadar Blog</a>
-                </div>
-                <h2><a href="https://socradar.io/blog/cisco-expressway-rce-cve-2026-76466-exploited/" target="_blank" rel="noopener noreferrer">Cisco Expressway RCE (CVE-2026-76466) Exploited for Root Access</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>100</b>Priority</span>
-                  <span><b>75</b>SOC value</span>
-                  <span><b>100</b>Confidence</span>
-                  <span><b>32</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  <a class="indicator" href="iocs.html">IOC 2 · IPv4</a>
-                </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Research</span><span class="tag">IOC</span><span class="tag">Vulnerability</span><span class="tag">Network</span><span class="topic">CVE-2026-76466</span><span class="topic">Cisco</span><span class="topic">Vulnerability</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, campaign priority, IOC 2, coherent attack event, vulnerability exploitation context, primary references 1</span>
-                  <span>Global · Research · Primary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://socradar.io/blog/cisco-expressway-rce-cve-2026-76466-exploited/">Primary source · SOCRadar Blog</a></div>
               </div>
             </article>
             
@@ -1651,52 +1788,6 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="Security Affairs"
-              data-country="Italy"
-              data-type="News"
-              data-topics="Data Breach"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="98"
-              data-soc-score="87"
-              data-confidence-score="72"
-              data-focus-rank="5"
-              data-date="1795427216">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/23</time>
-                  </div>
-                  <a class="source" href="https://securityaffairs.com/">Security Affairs</a>
-                </div>
-                <h2><a href="https://securityaffairs.com/203794/intelligence/bulgaria-discovers-massive-government-breach-after-five-years-of-undetected-spying.html" target="_blank" rel="noopener noreferrer">Bulgaria Discovers Massive Government Breach After Five Years of Undetected Spying</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>98</b>Priority</span>
-                  <span><b>87</b>SOC value</span>
-                  <span><b>72</b>Confidence</span>
-                  <span><b>35</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Data Breach</span><span class="tag">Security</span><span class="tag">Threat Intel</span><span class="topic">Data Breach</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, EN critical sector, campaign priority, coherent attack event, target and impact context, detection evidence context, critical sector, primary references 1</span>
-                  <span>Italy · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://www.bta.bg/en/news/bulgaria/1180195-government-uncovers-apparent-years-long-breach-of-administrative-networks">Primary source · bta.bg</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
               data-source="SOCRadar Blog"
               data-country="Global"
               data-type="Research"
@@ -1738,6 +1829,52 @@
                   <span>Global · Research · Primary</span>
                 </div>
                 <div class="card-links"><a class="primary-link" href="https://socradar.io/blog/drupal-fail2install-cve-2026-132165-exploited/">Primary source · SOCRadar Blog</a><span class="related">Also reported by Help Net Security</span></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-critical"
+              data-source="HackRead"
+              data-country="Global"
+              data-type="News"
+              data-topics="Android, Malware"
+              data-priority="Critical"
+              data-confidence="Medium"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="97"
+              data-soc-score="86"
+              data-confidence-score="67"
+              data-focus-rank="5"
+              data-date="1796041233">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/11/30</time>
+                  </div>
+                  <a class="source" href="https://hackread.com/">HackRead</a>
+                </div>
+                <h2><a href="https://hackread.com/android-telegram-fake-screens-steal-bank-logins/" target="_blank" rel="noopener noreferrer">Android Malware Sold on Telegram Uses Fake Screens to Steal Bank Logins</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>97</b>Priority</span>
+                  <span><b>86</b>SOC value</span>
+                  <span><b>67</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Security</span><span class="tag">Malware</span><span class="tag">Threat Intel</span><span class="tag">Mobile</span><span class="tag">Cryptocurrency</span><span class="topic">Android</span><span class="topic">Malware</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, EN critical sector, campaign priority, coherent attack event, target and impact context, critical sector, primary references 1</span>
+                  <span>Global · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal">Primary source · cloudsek.com</a></div>
               </div>
             </article>
             
@@ -1789,98 +1926,6 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="Securelist"
-              data-country="Russia"
-              data-type="Research"
-              data-topics="Microsoft, Phishing, Malware"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="97"
-              data-soc-score="78"
-              data-confidence-score="95"
-              data-focus-rank="5"
-              data-date="1795428043">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/23</time>
-                  </div>
-                  <a class="source" href="https://securelist.com/">Securelist</a>
-                </div>
-                <h2><a href="https://securelist.com/black-friday-threat-report-2026/122061/" target="_blank" rel="noopener noreferrer">Black Friday, red flags: too-good-to-be-true deals hiding real threats</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>97</b>Priority</span>
-                  <span><b>78</b>SOC value</span>
-                  <span><b>95</b>Confidence</span>
-                  <span><b>18</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Phishing</span><span class="tag">Malware</span><span class="tag">Endpoint</span><span class="topic">Microsoft</span><span class="topic">Phishing</span><span class="topic">Malware</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, EN critical sector, campaign priority, coherent attack event, critical sector, primary references 1</span>
-                  <span>Russia · Research · Primary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://securelist.com/black-friday-threat-report-2026/122061/">Primary source · Securelist</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="The Record"
-              data-country="United States"
-              data-type="News"
-              data-topics=""
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="97"
-              data-soc-score="74"
-              data-confidence-score="81"
-              data-focus-rank="5"
-              data-date="1795478400">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://therecord.media/">The Record</a>
-                </div>
-                <h2><a href="https://therecord.media/austrian-foreign-ministry-says-website-hacked" target="_blank" rel="noopener noreferrer">Hackers breach Austrian Foreign Ministry website, access diplomats&#x27; contact details</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>97</b>Priority</span>
-                  <span><b>74</b>SOC value</span>
-                  <span><b>81</b>Confidence</span>
-                  <span><b>18</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>3</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Threat Intel</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, EN critical sector, campaign priority, coherent attack event, critical sector, primary references 3</span>
-                  <span>United States · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://cert.europa.eu/publications/threat-intelligence/cb26-08">Primary source · CERT-EU Advisories</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
               data-source="Security Affairs"
               data-country="Italy"
               data-type="News"
@@ -1922,6 +1967,52 @@
                   <span>Italy · News · Secondary</span>
                 </div>
                 <div class="card-links"><a class="primary-link" href="https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/">Primary source · reuters.com</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-critical"
+              data-source="Darktrace"
+              data-country="United Kingdom"
+              data-type="Research"
+              data-topics="Ransomware"
+              data-priority="Critical"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="yes"
+              data-apt="no"
+              data-search-tags="Action NOW IOC"
+              data-priority-score="95"
+              data-soc-score="82"
+              data-confidence-score="100"
+              data-focus-rank="5"
+              data-date="1796033580">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/11/30</time>
+                  </div>
+                  <a class="source" href="https://www.darktrace.com/blog">Darktrace</a>
+                </div>
+                <h2><a href="https://www.darktrace.com/blog/gta-vi-cyber-threats-fake-downloads-ransomware-and-account-hijacking" target="_blank" rel="noopener noreferrer">GTA VI: Fake Downloads, Ransomware and Account Hijacking</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>95</b>Priority</span>
+                  <span><b>82</b>SOC value</span>
+                  <span><b>100</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  <a class="indicator" href="iocs.html">IOC 1 · Domain</a>
+                </div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Detection</span><span class="tag">Ransomware</span><span class="topic">Ransomware</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, IOC 1, coherent attack event, target and impact context, primary references 1</span>
+                  <span>United Kingdom · Research · Primary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://www.darktrace.com/blog/gta-vi-cyber-threats-fake-downloads-ransomware-and-account-hijacking">Primary source · Darktrace</a></div>
               </div>
             </article>
             
@@ -1973,47 +2064,47 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="Gendigital"
-              data-country="Global"
-              data-type="Vendor"
-              data-topics="Zero-Day, Malware"
+              data-source="The Record"
+              data-country="United States"
+              data-type="News"
+              data-topics="Microsoft, Malware"
               data-priority="Critical"
               data-confidence="High"
               data-japan="None"
-              data-ioc="yes"
+              data-ioc="no"
               data-apt="no"
-              data-search-tags="Action NOW IOC"
+              data-search-tags="Action NOW"
               data-priority-score="95"
-              data-soc-score="80"
-              data-confidence-score="94"
-              data-focus-rank="4"
-              data-date="1795478400">
+              data-soc-score="79"
+              data-confidence-score="81"
+              data-focus-rank="5"
+              data-date="1796115600">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://www.gendigital.com/blog/insights/research">Gendigital</a>
+                  <a class="source" href="https://therecord.media/">The Record</a>
                 </div>
-                <h2><a href="https://www.gendigital.com/blog/insights/research/remus-stealer-email-interception-analysis" target="_blank" rel="noopener noreferrer">Exposing the Gmail “Zero-Day” Behind Remus Stealer’s Email Interception Feature</a></h2>
+                <h2><a href="https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities" target="_blank" rel="noopener noreferrer">Azerbaijani civil society figures targeted with novel Windows malware made for spying</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>95</b>Priority</span>
-                  <span><b>80</b>SOC value</span>
-                  <span><b>94</b>Confidence</span>
-                  <span><b>8</b>Context</span>
-                  <span><b>4</b>active exploitation</span>
+                  <span><b>79</b>SOC value</span>
+                  <span><b>81</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  <a class="indicator" href="iocs.html">IOC 6 · SHA256</a>
+                  <span><b>3</b>Primary</span>
+                  
                 </div>
-                <div class="labels"><span class="tag">Research</span><span class="tag">Threat Intel</span><span class="tag">Zero-Day</span><span class="tag">Malware</span><span class="topic">Zero-Day</span><span class="topic">Malware</span></div>
+                <div class="labels"><span class="tag">Malware</span><span class="tag">Threat Intel</span><span class="tag">Endpoint</span><span class="topic">Microsoft</span><span class="topic">Malware</span></div>
                 <div class="evidence">
-                  <span>focus: active exploitation, EN attack activity, EN active exploit/PoC/zero-day, active exploitation priority, IOC 6, target and impact context, primary references 1</span>
-                  <span>Global · Vendor · Primary</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 3</span>
+                  <span>United States · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.gendigital.com/blog/insights/research/remus-stealer-email-interception-analysis">Primary source · Gendigital</a></div>
+                <div class="card-links"><a class="primary-link" href="http://accessnow.org/azerbaijan-malware">Primary source · accessnow.org</a></div>
               </div>
             </article>
             
@@ -2060,52 +2151,6 @@
                   <span>United Kingdom · News · Secondary</span>
                 </div>
                 <div class="card-links"><a class="primary-link" href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/">Primary source · Microsoft Security Blog</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="The HackersNews"
-              data-country="United States"
-              data-type="News"
-              data-topics="Vulnerability, Exploit"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="94"
-              data-soc-score="75"
-              data-confidence-score="72"
-              data-focus-rank="5"
-              data-date="1795425116">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/23</time>
-                  </div>
-                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
-                </div>
-                <h2><a href="https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html" target="_blank" rel="noopener noreferrer">Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>94</b>Priority</span>
-                  <span><b>75</b>SOC value</span>
-                  <span><b>72</b>Confidence</span>
-                  <span><b>40</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Vulnerability</span><span class="tag">Exploit</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, campaign priority, coherent attack event, target and impact context, vulnerability exploitation context, primary references 1</span>
-                  <span>United States · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog">Primary source · CISA</a></div>
               </div>
             </article>
             
@@ -2198,144 +2243,6 @@
                   <span>United States · News · Secondary</span>
                 </div>
                 <div class="card-links"><a class="primary-link" href="https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/">Primary source · reuters.com</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="SOCRadar Blog"
-              data-country="Global"
-              data-type="Research"
-              data-topics="CVE-2026-84869, Vulnerability, Exploit"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="yes"
-              data-apt="no"
-              data-search-tags="Action NOW IOC"
-              data-priority-score="92"
-              data-soc-score="75"
-              data-confidence-score="100"
-              data-focus-rank="5"
-              data-date="1795530070">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://socradar.io/blog/">SOCRadar Blog</a>
-                </div>
-                <h2><a href="https://socradar.io/blog/screenconnect-cve-2026-84869-exploitation/" target="_blank" rel="noopener noreferrer">ScreenConnect Flaw CVE-2026-84869 Exploited</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>92</b>Priority</span>
-                  <span><b>75</b>SOC value</span>
-                  <span><b>100</b>Confidence</span>
-                  <span><b>18</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>2</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  <a class="indicator" href="iocs.html">IOC 8 · Domain, IPv4, SHA256</a>
-                </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Research</span><span class="tag">IOC</span><span class="tag">Vulnerability</span><span class="tag">Exploit</span><span class="topic">CVE-2026-84869</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, IOC 8, coherent attack event, reported by 2 sources, primary references 1</span>
-                  <span>Global · Research · Primary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://socradar.io/blog/screenconnect-cve-2026-84869-exploitation/">Primary source · SOCRadar Blog</a><span class="related">Also reported by The HackersNews</span></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="SOCRadar Blog"
-              data-country="Global"
-              data-type="Research"
-              data-topics="Network Edge, Vulnerability, Exploit, Zero-Day, Data Breach"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="92"
-              data-soc-score="73"
-              data-confidence-score="76"
-              data-focus-rank="4"
-              data-date="1795431357">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/23</time>
-                  </div>
-                  <a class="source" href="https://socradar.io/blog/">SOCRadar Blog</a>
-                </div>
-                <h2><a href="https://socradar.io/blog/kepco-aeromexico-defense-leak-rcs-zero-day/" target="_blank" rel="noopener noreferrer">KEPCO Breach, Aeroméxico Records, Defense Contractor Leak, RCS Zero-Day, Frappe RCE, VPN Access Auction, and Eclipse RaaS</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>92</b>Priority</span>
-                  <span><b>73</b>SOC value</span>
-                  <span><b>76</b>Confidence</span>
-                  <span><b>2</b>Context</span>
-                  <span><b>4</b>active exploitation</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Research</span><span class="tag">IOC</span><span class="tag">Vulnerability</span><span class="tag">Exploit</span><span class="topic">Network Edge</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span><span class="topic">Zero-Day</span><span class="topic">Data Breach</span></div>
-                <div class="evidence">
-                  <span>focus: active exploitation, EN attack activity, EN active exploit/PoC/zero-day, EN detection/analysis, EN critical sector, active exploitation priority, target and impact context, uncertain reporting, critical sector, primary references 1</span>
-                  <span>Global · Research · Primary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://socradar.io/blog/kepco-aeromexico-defense-leak-rcs-zero-day/">Primary source · SOCRadar Blog</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="CheckPoint"
-              data-country="Israel"
-              data-type="Research"
-              data-topics="MuddyWater, Malware, APT"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="yes"
-              data-search-tags="Action NOW APT"
-              data-priority-score="92"
-              data-soc-score="63"
-              data-confidence-score="94"
-              data-focus-rank="6"
-              data-date="1795529635">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://research.checkpoint.com/">CheckPoint</a>
-                </div>
-                <h2><a href="https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/" target="_blank" rel="noopener noreferrer">Volant Manticore: Flying Under the Radar</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>92</b>Priority</span>
-                  <span><b>63</b>SOC value</span>
-                  <span><b>94</b>Confidence</span>
-                  <span><b>0</b>Context</span>
-                  <span><b>6</b>APT / targeted campaign</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Malware</span><span class="tag">Threat Actor</span><span class="tag">APT</span><span class="topic">MuddyWater</span><span class="topic">Malware</span><span class="topic">APT</span></div>
-                <div class="evidence">
-                  <span>focus: APT / targeted campaign, EN attack activity, EN detection/analysis, APT/campaign priority, primary references 1</span>
-                  <span>Israel · Research · Primary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/">Primary source · CheckPoint</a></div>
               </div>
             </article>
             
@@ -2479,52 +2386,6 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="The HackersNews"
-              data-country="United States"
-              data-type="News"
-              data-topics="Network Edge"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="90"
-              data-soc-score="84"
-              data-confidence-score="72"
-              data-focus-rank="5"
-              data-date="1795455915">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
-                </div>
-                <h2><a href="https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html" target="_blank" rel="noopener noreferrer">Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>90</b>Priority</span>
-                  <span><b>84</b>SOC value</span>
-                  <span><b>72</b>Confidence</span>
-                  <span><b>27</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Threat Actor</span><span class="tag">Network</span><span class="tag">Detection</span><span class="topic">Network Edge</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, EN detection/analysis, campaign priority, coherent attack event, detection evidence context, primary references 1</span>
-                  <span>United States · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://www.rapid7.com/blog/post/tr-spying-on-governments-no-malware-custom-webworms-toolkit-softether-bridge/">Primary source · Rapid7</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
               data-source="Barracuda Labs"
               data-country="United States"
               data-type="Vendor"
@@ -2571,10 +2432,10 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="Help Net Security"
-              data-country="Croatia"
+              data-source="The HackersNews"
+              data-country="United States"
               data-type="News"
-              data-topics="Network Edge, Malware, Cloud"
+              data-topics="Microsoft, Supply Chain, Malware, AI Security"
               data-priority="Critical"
               data-confidence="High"
               data-japan="None"
@@ -2582,36 +2443,128 @@
               data-apt="no"
               data-search-tags="Action NOW"
               data-priority-score="89"
-              data-soc-score="81"
-              data-confidence-score="77"
+              data-soc-score="82"
+              data-confidence-score="72"
               data-focus-rank="5"
-              data-date="1795446350">
+              data-date="1796128587">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://www.helpnetsecurity.com/">Help Net Security</a>
+                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
                 </div>
-                <h2><a href="https://www.helpnetsecurity.com/2026/11/23/gl-inet-cloud-compromise-malware-backdoors/" target="_blank" rel="noopener noreferrer">GL.iNet cloud compromise hits routers and KVMs, older backdoors also found</a></h2>
+                <h2><a href="https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html" target="_blank" rel="noopener noreferrer">Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>89</b>Priority</span>
-                  <span><b>81</b>SOC value</span>
-                  <span><b>77</b>Confidence</span>
-                  <span><b>26</b>Context</span>
+                  <span><b>82</b>SOC value</span>
+                  <span><b>72</b>Confidence</span>
+                  <span><b>33</b>Context</span>
                   <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
                   <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Malware</span><span class="tag">Cloud</span><span class="tag">Network</span><span class="topic">Network Edge</span><span class="topic">Malware</span><span class="topic">Cloud</span></div>
+                <div class="labels"><span class="tag">Malware</span><span class="tag">Supply Chain</span><span class="tag">AI Security</span><span class="tag">Endpoint</span><span class="topic">Microsoft</span><span class="topic">Supply Chain</span><span class="topic">Malware</span><span class="topic">AI Security</span></div>
                 <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 1</span>
-                  <span>Croatia · News · Secondary</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, indicator context, primary references 1</span>
+                  <span>United States · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://forum.gl-inet.com/t/found-other-malware-while-looking-for-11-20-evidence/73097">Primary source · forum.gl-inet.com</a></div>
+                <div class="card-links"><a class="primary-link" href="https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/">Primary source · research.jfrog.com</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-critical"
+              data-source="The HackersNews"
+              data-country="United States"
+              data-type="News"
+              data-topics="AI Security"
+              data-priority="Critical"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="89"
+              data-soc-score="71"
+              data-confidence-score="81"
+              data-focus-rank="5"
+              data-date="1796120607">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
+                </div>
+                <h2><a href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html" target="_blank" rel="noopener noreferrer">ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>89</b>Priority</span>
+                  <span><b>71</b>SOC value</span>
+                  <span><b>81</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>3</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">AI Security</span><span class="topic">AI Security</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 3</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me">Primary source · PortSwigger Research</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-critical"
+              data-source="The HackersNews"
+              data-country="United States"
+              data-type="News"
+              data-topics="Microsoft, Malware, Phishing"
+              data-priority="Critical"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="89"
+              data-soc-score="71"
+              data-confidence-score="81"
+              data-focus-rank="5"
+              data-date="1796117821">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Critical</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
+                </div>
+                <h2><a href="https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html" target="_blank" rel="noopener noreferrer">New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>89</b>Priority</span>
+                  <span><b>71</b>SOC value</span>
+                  <span><b>81</b>Confidence</span>
+                  <span><b>18</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>3</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Malware</span><span class="tag">Phishing</span><span class="tag">Endpoint</span><span class="topic">Microsoft</span><span class="topic">Malware</span><span class="topic">Phishing</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, primary references 3</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://citizenlab.ca/research/surfacing-malware-targeting-azerbaijani-civil-society/">Primary source · citizenlab.ca</a></div>
               </div>
             </article>
             
@@ -2847,10 +2800,10 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="SecurityWeek"
-              data-country="United States"
+              data-source="Security Affairs"
+              data-country="Italy"
               data-type="News"
-              data-topics="Vulnerability, Malware"
+              data-topics="Vulnerability"
               data-priority="Critical"
               data-confidence="High"
               data-japan="None"
@@ -2858,36 +2811,36 @@
               data-apt="no"
               data-search-tags="Action NOW"
               data-priority-score="87"
-              data-soc-score="72"
-              data-confidence-score="78"
-              data-focus-rank="5"
-              data-date="1795440382">
+              data-soc-score="64"
+              data-confidence-score="74"
+              data-focus-rank="4"
+              data-date="1795607214">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/23</time>
+                    <time>2026/11/25</time>
                   </div>
-                  <a class="source" href="https://www.securityweek.com/">SecurityWeek</a>
+                  <a class="source" href="https://securityaffairs.com/">Security Affairs</a>
                 </div>
-                <h2><a href="https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/" target="_blank" rel="noopener noreferrer">GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw</a></h2>
+                <h2><a href="https://securityaffairs.com/203965/uncategorized/u-s-cisa-adds-drupal-core-idunno-anticsrf-and-optimizely-web-experimentation-flaws-to-its-known-exploited-vulnerabilities-catalog.html" target="_blank" rel="noopener noreferrer">U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>87</b>Priority</span>
-                  <span><b>72</b>SOC value</span>
-                  <span><b>78</b>Confidence</span>
-                  <span><b>18</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
+                  <span><b>64</b>SOC value</span>
+                  <span><b>74</b>Confidence</span>
+                  <span><b>29</b>Context</span>
+                  <span><b>4</b>active exploitation</span>
+                  <span><b>3</b>Refs</span>
                   <span><b>2</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Vulnerability</span><span class="tag">Malware</span><span class="tag">Network</span><span class="topic">Vulnerability</span><span class="topic">Malware</span></div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Vulnerability</span><span class="topic">Vulnerability</span></div>
                 <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, primary references 2</span>
-                  <span>United States · News · Secondary</span>
+                  <span>focus: active exploitation, EN active exploit/PoC/zero-day, active exploitation priority, vulnerability exploitation context, indicator context, reported by 3 sources, primary references 2</span>
+                  <span>Italy · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.gl-inet.com/en-eu/blogs/blog/glinet-security-notice-2026-11-20">Primary source · gl-inet.com</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog">Primary source · CISA</a></div>
               </div>
             </article>
             
@@ -3031,98 +2984,6 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="Help Net Security"
-              data-country="Croatia"
-              data-type="News"
-              data-topics="Identity, Data Breach, APT"
-              data-priority="Critical"
-              data-confidence="Medium"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="yes"
-              data-search-tags="Action NOW APT"
-              data-priority-score="86"
-              data-soc-score="49"
-              data-confidence-score="69"
-              data-focus-rank="6"
-              data-date="1795524427">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://www.helpnetsecurity.com/">Help Net Security</a>
-                </div>
-                <h2><a href="https://www.helpnetsecurity.com/2026/11/24/shinyhunters-inception-leak-site-okta/" target="_blank" rel="noopener noreferrer">ShinyHunters-linked crew resurfaces on new leak site</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>86</b>Priority</span>
-                  <span><b>49</b>SOC value</span>
-                  <span><b>69</b>Confidence</span>
-                  <span><b>8</b>Context</span>
-                  <span><b>6</b>APT / targeted campaign</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>2</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Identity</span><span class="tag">Data Breach</span><span class="tag">APT</span><span class="tag">Threat Actor</span><span class="topic">Identity</span><span class="topic">Data Breach</span><span class="topic">APT</span></div>
-                <div class="evidence">
-                  <span>focus: APT / targeted campaign, EN critical sector, APT/campaign priority, target and impact context, critical sector, primary references 2</span>
-                  <span>Croatia · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://www.ic3.gov/PSA/2025/PSA250723">Primary source · FBI IC3 Alerts</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="SecurityWeek"
-              data-country="United States"
-              data-type="News"
-              data-topics="AI Security, Vulnerability"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="85"
-              data-soc-score="70"
-              data-confidence-score="76"
-              data-focus-rank="5"
-              data-date="1795530116">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://www.securityweek.com/">SecurityWeek</a>
-                </div>
-                <h2><a href="https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/" target="_blank" rel="noopener noreferrer">Check Point Security Management Servers Hacked in AI-Assisted Campaign</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>85</b>Priority</span>
-                  <span><b>70</b>SOC value</span>
-                  <span><b>76</b>Confidence</span>
-                  <span><b>26</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>3</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">AI Security</span><span class="tag">Vulnerability</span><span class="tag">Threat Intel</span><span class="topic">AI Security</span><span class="topic">Vulnerability</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN IOC/detection/hunting, campaign priority, coherent attack event, target and impact context, reported by 3 sources, primary references 1</span>
-                  <span>United States · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign">Primary source · Greynoise</a><span class="related">Also reported by Bleeping Computer, Cybersecurity Dive</span></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
               data-source="The HackersNews"
               data-country="United States"
               data-type="News"
@@ -3169,47 +3030,47 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="Security Affairs"
-              data-country="Italy"
+              data-source="The HackersNews"
+              data-country="United States"
               data-type="News"
-              data-topics="Data Breach"
+              data-topics="Android, Malware, AI Security"
               data-priority="Critical"
               data-confidence="High"
               data-japan="None"
               data-ioc="no"
               data-apt="no"
               data-search-tags="Action NOW"
-              data-priority-score="85"
-              data-soc-score="69"
-              data-confidence-score="78"
+              data-priority-score="84"
+              data-soc-score="75"
+              data-confidence-score="72"
               data-focus-rank="5"
-              data-date="1795503905">
+              data-date="1796028671">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
+                    <time>2026/11/30</time>
                   </div>
-                  <a class="source" href="https://securityaffairs.com/">Security Affairs</a>
+                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
                 </div>
-                <h2><a href="https://securityaffairs.com/203865/cyber-crime/hackers-may-have-breached-fbi-database-used-by-police-nationwide.html" target="_blank" rel="noopener noreferrer">Hackers May Have Breached FBI Database Used by Police Nationwide</a></h2>
+                <h2><a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html" target="_blank" rel="noopener noreferrer">Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</a></h2>
                 <div class="scores" aria-label="Article scores">
-                  <span><b>85</b>Priority</span>
-                  <span><b>69</b>SOC value</span>
-                  <span><b>78</b>Confidence</span>
+                  <span><b>84</b>Priority</span>
+                  <span><b>75</b>SOC value</span>
+                  <span><b>72</b>Confidence</span>
                   <span><b>26</b>Context</span>
                   <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
-                  <span><b>2</b>Primary</span>
+                  <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Data Breach</span><span class="tag">Security</span><span class="tag">Threat Intel</span><span class="topic">Data Breach</span></div>
+                <div class="labels"><span class="tag">Malware</span><span class="tag">Mobile</span><span class="tag">AI Security</span><span class="tag">Cryptocurrency</span><span class="topic">Android</span><span class="topic">Malware</span><span class="topic">AI Security</span></div>
                 <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 2</span>
-                  <span>Italy · News · Secondary</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 1</span>
+                  <span>United States · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.bbc.com/news/articles/cvze7de86pk3o">Primary source · bbc.com</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal">Primary source · cloudsek.com</a></div>
               </div>
             </article>
             
@@ -3353,56 +3214,10 @@
             
 
             <article class="threat-card priority-critical"
-              data-source="The HackersNews"
-              data-country="United States"
+              data-source="Infosecurity Magazine"
+              data-country="United Kingdom"
               data-type="News"
-              data-topics="Vulnerability, Malware, Cloud"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="84"
-              data-soc-score="75"
-              data-confidence-score="72"
-              data-focus-rank="5"
-              data-date="1795424648">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/23</time>
-                  </div>
-                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
-                </div>
-                <h2><a href="https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html" target="_blank" rel="noopener noreferrer">Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>84</b>Priority</span>
-                  <span><b>75</b>SOC value</span>
-                  <span><b>72</b>Confidence</span>
-                  <span><b>26</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Vulnerability</span><span class="tag">Malware</span><span class="tag">Cloud</span><span class="topic">Vulnerability</span><span class="topic">Malware</span><span class="topic">Cloud</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 1</span>
-                  <span>United States · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://forum.gl-inet.com/t/2026-11-20-gl-inet-security-notice-goodcloud-kvm-routers/73056/79">Primary source · forum.gl-inet.com</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="HackRead"
-              data-country="Global"
-              data-type="News"
-              data-topics="Apple/iOS, Malware"
+              data-topics="Android, Malware"
               data-priority="Critical"
               data-confidence="Medium"
               data-japan="None"
@@ -3413,17 +3228,17 @@
               data-soc-score="75"
               data-confidence-score="67"
               data-focus-rank="5"
-              data-date="1795458105">
+              data-date="1796133900">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Critical</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://hackread.com/">HackRead</a>
+                  <a class="source" href="https://www.infosecurity-magazine.com/">Infosecurity Magazine</a>
                 </div>
-                <h2><a href="https://hackread.com/google-ads-mac-malware-fake-codex-claude-code/" target="_blank" rel="noopener noreferrer">Malicious Google Ads Target Mac Users with Fake Codex and Claude Code Downloads</a></h2>
+                <h2><a href="https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/" target="_blank" rel="noopener noreferrer">New TZRat Android Malware Abuses Debugging to Stream Screens</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>83</b>Priority</span>
                   <span><b>75</b>SOC value</span>
@@ -3434,58 +3249,12 @@
                   <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Security</span><span class="tag">Malware</span><span class="tag">Threat Intel</span><span class="tag">Endpoint</span><span class="topic">Apple/iOS</span><span class="topic">Malware</span></div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Malware</span><span class="tag">Mobile</span><span class="topic">Android</span><span class="topic">Malware</span></div>
                 <div class="evidence">
                   <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 1</span>
-                  <span>Global · News · Secondary</span>
+                  <span>United Kingdom · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.catonetworks.com/blog/threat-actors-abuse-suspected-compromised-google-ads-accounts-to-target-developers-with-fake-tools/">Primary source · Cato Networks</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="Security Affairs"
-              data-country="Italy"
-              data-type="News"
-              data-topics="Network Edge, Vulnerability"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="83"
-              data-soc-score="62"
-              data-confidence-score="72"
-              data-focus-rank="4"
-              data-date="1795673109">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/26</time>
-                  </div>
-                  <a class="source" href="https://securityaffairs.com/">Security Affairs</a>
-                </div>
-                <h2><a href="https://securityaffairs.com/204014/hacking/u-s-cisa-adds-hpe-juniper-session-smart-conductor-and-session-smart-router-flaw-to-its-known-exploited-vulnerabilities-catalog.html" target="_blank" rel="noopener noreferrer">U.S. CISA adds HPE, Danfoss, Mitel MiCollab, and Vates Xen Orchestra flaws to its Known Exploited Vulnerabilities catalog</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>83</b>Priority</span>
-                  <span><b>62</b>SOC value</span>
-                  <span><b>72</b>Confidence</span>
-                  <span><b>29</b>Context</span>
-                  <span><b>4</b>active exploitation</span>
-                  <span><b>2</b>Refs</span>
-                  <span><b>2</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Security</span><span class="tag">Threat Intel</span><span class="tag">Vulnerability</span><span class="tag">Network</span><span class="topic">Network Edge</span><span class="topic">Vulnerability</span></div>
-                <div class="evidence">
-                  <span>focus: active exploitation, EN active exploit/PoC/zero-day, active exploitation priority, vulnerability exploitation context, indicator context, reported by 2 sources, primary references 2</span>
-                  <span>Italy · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog">Primary source · CISA</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/">Primary source · eset.com</a></div>
               </div>
             </article>
             
@@ -3532,52 +3301,6 @@
                   <span>United States · News · Secondary</span>
                 </div>
                 <div class="card-links"><a class="primary-link" href="https://www.recordedfuture.com/research/ai-cyber-threat-trends-2026">Primary source · Recorded Future</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-critical"
-              data-source="The HackersNews"
-              data-country="United States"
-              data-type="News"
-              data-topics="AI Security"
-              data-priority="Critical"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="81"
-              data-soc-score="51"
-              data-confidence-score="81"
-              data-focus-rank="5"
-              data-date="1795422255">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Critical</span>
-                    <time>2026/11/23</time>
-                  </div>
-                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
-                </div>
-                <h2><a href="https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html" target="_blank" rel="noopener noreferrer">AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>81</b>Priority</span>
-                  <span><b>51</b>SOC value</span>
-                  <span><b>81</b>Confidence</span>
-                  <span><b>18</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>3</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Threat Actor</span><span class="tag">AI Security</span><span class="topic">AI Security</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, EN critical sector, campaign priority, coherent attack event, critical sector, primary references 3</span>
-                  <span>United States · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion">Primary source · Elastic</a></div>
               </div>
             </article>
             
@@ -3767,47 +3490,93 @@
             
 
             <article class="threat-card priority-high"
-              data-source="The HackersNews"
+              data-source="Bleeping Computer"
               data-country="United States"
               data-type="News"
-              data-topics="Ransomware, Phishing, Identity, Data Breach, APT"
+              data-topics="Identity, AI Security"
               data-priority="High"
               data-confidence="Medium"
               data-japan="None"
               data-ioc="no"
-              data-apt="yes"
-              data-search-tags="Action NOW APT"
-              data-priority-score="78"
-              data-soc-score="44"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="77"
+              data-soc-score="67"
               data-confidence-score="67"
-              data-focus-rank="6"
-              data-date="1795526901">
+              data-focus-rank="5"
+              data-date="1796042394">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">High</span>
-                    <time>2026/11/24</time>
+                    <time>2026/11/30</time>
                   </div>
-                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
+                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
                 </div>
-                <h2><a href="https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html" target="_blank" rel="noopener noreferrer">Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site</a></h2>
+                <h2><a href="https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/" target="_blank" rel="noopener noreferrer">AI-powered React2Keys campaign steals secrets from 400 organizations</a></h2>
                 <div class="scores" aria-label="Article scores">
-                  <span><b>78</b>Priority</span>
-                  <span><b>44</b>SOC value</span>
+                  <span><b>77</b>Priority</span>
+                  <span><b>67</b>SOC value</span>
                   <span><b>67</b>Confidence</span>
-                  <span><b>8</b>Context</span>
-                  <span><b>6</b>APT / targeted campaign</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
-                  <span><b>3</b>Primary</span>
+                  <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Ransomware</span><span class="tag">Phishing</span><span class="tag">Threat Intel</span><span class="tag">Identity</span><span class="tag">Data Breach</span><span class="topic">Ransomware</span><span class="topic">Phishing</span><span class="topic">Identity</span><span class="topic">Data Breach</span><span class="topic">APT</span></div>
+                <div class="labels"><span class="tag">Security</span><span class="tag">Identity</span><span class="tag">AI Security</span><span class="topic">Identity</span><span class="topic">AI Security</span></div>
                 <div class="evidence">
-                  <span>focus: APT / targeted campaign, APT/campaign priority, target and impact context, primary references 3</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 1</span>
                   <span>United States · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://ransomware.live/group/Inception">Primary source · ransomware.live</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft">Primary source · cloudsek.com</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-high"
+              data-source="Bleeping Computer"
+              data-country="United States"
+              data-type="News"
+              data-topics=""
+              data-priority="High"
+              data-confidence="Medium"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="77"
+              data-soc-score="67"
+              data-confidence-score="67"
+              data-focus-rank="5"
+              data-date="1796033414">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">High</span>
+                    <time>2026/11/30</time>
+                  </div>
+                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
+                </div>
+                <h2><a href="https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/" target="_blank" rel="noopener noreferrer">RuneScape dev discloses breach, warns players to change passwords</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>77</b>Priority</span>
+                  <span><b>67</b>SOC value</span>
+                  <span><b>67</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Security</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 1</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://secure.runescape.com/m=news/november-28-downtime">Primary source · secure.runescape.com</a></div>
               </div>
             </article>
             
@@ -3854,6 +3623,52 @@
                   <span>Global · News · Secondary</span>
                 </div>
                 <div class="card-links"><a class="primary-link" href="https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts">Primary source · Bitdefender Labs</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-high"
+              data-source="Bleeping Computer"
+              data-country="United States"
+              data-type="News"
+              data-topics="Vulnerability"
+              data-priority="High"
+              data-confidence="Medium"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="77"
+              data-soc-score="67"
+              data-confidence-score="67"
+              data-focus-rank="5"
+              data-date="1795536923">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">High</span>
+                    <time>2026/11/25</time>
+                  </div>
+                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
+                </div>
+                <h2><a href="https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/" target="_blank" rel="noopener noreferrer">Hackers compromise Check Point Servers in 22 organizations</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>77</b>Priority</span>
+                  <span><b>67</b>SOC value</span>
+                  <span><b>67</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Security</span><span class="tag">Vulnerability</span><span class="tag">Threat Actor</span><span class="topic">Vulnerability</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 1</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign">Primary source · Greynoise</a></div>
               </div>
             </article>
             
@@ -3908,44 +3723,90 @@
               data-source="Unit42"
               data-country="United States"
               data-type="Research"
-              data-topics="Malware, Vulnerability, Identity, AI Security"
+              data-topics="Operational Technology, ICS/OT"
               data-priority="High"
               data-confidence="High"
               data-japan="None"
-              data-ioc="yes"
+              data-ioc="no"
               data-apt="no"
-              data-search-tags="Action NOW IOC"
+              data-search-tags="Action NOW"
               data-priority-score="76"
               data-soc-score="56"
               data-confidence-score="100"
               data-focus-rank="5"
-              data-date="1795532419">
+              data-date="1796076004">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">High</span>
-                    <time>2026/11/25</time>
+                    <time>2026/12/01</time>
                   </div>
                   <a class="source" href="https://unit42.paloaltonetworks.com/">Unit42</a>
                 </div>
-                <h2><a href="https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/" target="_blank" rel="noopener noreferrer">Recent Trends and Tactics of Agentic AI Attacks</a></h2>
+                <h2><a href="https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/" target="_blank" rel="noopener noreferrer">The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>76</b>Priority</span>
                   <span><b>56</b>SOC value</span>
+                  <span><b>100</b>Confidence</span>
+                  <span><b>38</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Threat Actor</span><span class="tag">ICS/OT</span><span class="topic">Operational Technology</span><span class="topic">ICS/OT</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, campaign priority, coherent attack event, target and impact context, detection evidence context, primary references 1</span>
+                  <span>United States · Research · Primary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/">Primary source · Unit42</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-high"
+              data-source="CheckPoint"
+              data-country="Israel"
+              data-type="Research"
+              data-topics="Vulnerability"
+              data-priority="High"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="76"
+              data-soc-score="47"
+              data-confidence-score="100"
+              data-focus-rank="5"
+              data-date="1796050473">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">High</span>
+                    <time>2026/11/30</time>
+                  </div>
+                  <a class="source" href="https://research.checkpoint.com/">CheckPoint</a>
+                </div>
+                <h2><a href="https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/" target="_blank" rel="noopener noreferrer">30th November – Threat Intelligence Report</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>76</b>Priority</span>
+                  <span><b>47</b>SOC value</span>
                   <span><b>100</b>Confidence</span>
                   <span><b>18</b>Context</span>
                   <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
                   <span><b>1</b>Primary</span>
-                  <a class="indicator" href="iocs.html">IOC 6 · Domain, IPv4</a>
+                  
                 </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Malware</span><span class="tag">Vulnerability</span><span class="tag">Identity</span><span class="tag">AI Security</span><span class="topic">Malware</span><span class="topic">Vulnerability</span><span class="topic">Identity</span><span class="topic">AI Security</span></div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Vulnerability</span><span class="tag">Patch</span><span class="topic">Vulnerability</span></div>
                 <div class="evidence">
-                  <span>focus: attack campaign / intrusion, campaign priority, IOC 6, coherent attack event, primary references 1</span>
-                  <span>United States · Research · Primary</span>
+                  <span>focus: attack campaign / intrusion, EN critical sector, campaign priority, coherent attack event, critical sector, primary references 1</span>
+                  <span>Israel · Research · Primary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/">Primary source · Unit42</a></div>
+                <div class="card-links"><a class="primary-link" href="https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/">Primary source · CheckPoint</a></div>
               </div>
             </article>
             
@@ -3965,17 +3826,17 @@
               data-soc-score="47"
               data-confidence-score="94"
               data-focus-rank="4"
-              data-date="1795737600">
+              data-date="1795996800">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">High</span>
-                    <time>2026/11/27</time>
+                    <time>2026/11/30</time>
                   </div>
                   <a class="source" href="https://www.cisa.gov/news-events/cybersecurity-advisories">CISA</a>
                 </div>
-                <h2><a href="https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">CISA Adds Three Known Exploited Vulnerabilities to Catalog</a></h2>
+                <h2><a href="https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">CISA Adds Two Known Exploited Vulnerabilities to Catalog</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>76</b>Priority</span>
                   <span><b>47</b>SOC value</span>
@@ -3991,7 +3852,7 @@
                   <span>focus: active exploitation, EN active exploit/PoC/zero-day, active exploitation priority, vulnerability exploitation context, reported by 3 sources, primary references 1</span>
                   <span>Global · Government · Primary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog">Primary source · CISA</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog">Primary source · CISA</a></div>
               </div>
             </article>
             
@@ -4181,10 +4042,10 @@
             
 
             <article class="threat-card priority-high"
-              data-source="The Record"
-              data-country="United States"
+              data-source="Security Affairs"
+              data-country="Italy"
               data-type="News"
-              data-topics=""
+              data-topics="AI Security"
               data-priority="High"
               data-confidence="High"
               data-japan="None"
@@ -4192,36 +4053,36 @@
               data-apt="no"
               data-search-tags="Action NOW"
               data-priority-score="72"
-              data-soc-score="48"
-              data-confidence-score="80"
+              data-soc-score="59"
+              data-confidence-score="72"
               data-focus-rank="5"
-              data-date="1795478400">
+              data-date="1796081621">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">High</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://therecord.media/">The Record</a>
+                  <a class="source" href="https://securityaffairs.com/">Security Affairs</a>
                 </div>
-                <h2><a href="https://therecord.media/laliga-hacked-spain-top-professional-league-confirms-cyber-incident" target="_blank" rel="noopener noreferrer">LaLiga hacked: Spain’s top football league confirms theft of fans’ personal data</a></h2>
+                <h2><a href="https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html" target="_blank" rel="noopener noreferrer">737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>72</b>Priority</span>
-                  <span><b>48</b>SOC value</span>
-                  <span><b>80</b>Confidence</span>
-                  <span><b>26</b>Context</span>
+                  <span><b>59</b>SOC value</span>
+                  <span><b>72</b>Confidence</span>
+                  <span><b>18</b>Context</span>
                   <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>2</b>Refs</span>
-                  <span><b>2</b>Primary</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Threat Intel</span></div>
+                <div class="labels"><span class="tag">AI Security</span><span class="tag">Security</span><span class="tag">Threat Intel</span><span class="topic">AI Security</span></div>
                 <div class="evidence">
-                  <span>focus: attack campaign / intrusion, campaign priority, coherent attack event, target and impact context, reported by 2 sources, primary references 2</span>
-                  <span>United States · News · Secondary</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, primary references 1</span>
+                  <span>Italy · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.recordedfuture.com/research/ai-cyber-threat-trends-2026">Primary source · Recorded Future</a><span class="related">Also reported by Bleeping Computer</span></div>
+                <div class="card-links"><a class="primary-link" href="https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/">Primary source · SOCRadar Blog</a></div>
               </div>
             </article>
             
@@ -4273,47 +4134,47 @@
             
 
             <article class="threat-card priority-high"
-              data-source="Orca Security"
-              data-country="Israel"
-              data-type="Vendor"
-              data-topics="Supply Chain, Cloud, Vulnerability, Malware"
+              data-source="Bleeping Computer"
+              data-country="United States"
+              data-type="News"
+              data-topics="Vulnerability, Exploit"
               data-priority="High"
-              data-confidence="High"
+              data-confidence="Medium"
               data-japan="None"
               data-ioc="no"
               data-apt="no"
               data-search-tags="Action NOW"
-              data-priority-score="69"
-              data-soc-score="67"
-              data-confidence-score="93"
-              data-focus-rank="3"
-              data-date="1795525200">
+              data-priority-score="71"
+              data-soc-score="59"
+              data-confidence-score="67"
+              data-focus-rank="5"
+              data-date="1796055614">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">High</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://orca.security/resources/blog/">Orca Security</a>
+                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
                 </div>
-                <h2><a href="https://orca.security/resources/blog/caught-by-behavior-how-orca-sensor-exposed-a-cloud-intrusion-in-real-time/" target="_blank" rel="noopener noreferrer">Caught by Behavior: How Orca Sensor Exposed a Cloud Intrusion in Real Time</a></h2>
+                <h2><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/" target="_blank" rel="noopener noreferrer">Hackers exploit critical WordPress WP Rocket flaw to breach sites</a></h2>
                 <div class="scores" aria-label="Article scores">
-                  <span><b>69</b>Priority</span>
-                  <span><b>67</b>SOC value</span>
-                  <span><b>93</b>Confidence</span>
-                  <span><b>9</b>Context</span>
-                  <span><b>3</b>incident / breach</span>
+                  <span><b>71</b>Priority</span>
+                  <span><b>59</b>SOC value</span>
+                  <span><b>67</b>Confidence</span>
+                  <span><b>18</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
                   <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Cloud</span><span class="tag">Vulnerability</span><span class="tag">Threat Intel</span><span class="tag">Malware</span><span class="tag">Supply Chain</span><span class="topic">Supply Chain</span><span class="topic">Cloud</span><span class="topic">Vulnerability</span><span class="topic">Malware</span></div>
+                <div class="labels"><span class="tag">Security</span><span class="tag">Vulnerability</span><span class="tag">Exploit</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span></div>
                 <div class="evidence">
-                  <span>focus: incident / breach, EN attack activity, EN IOC/detection/hunting, indicator context, primary references 1</span>
-                  <span>Israel · Vendor · Primary</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, primary references 1</span>
+                  <span>United States · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://orca.security/resources/blog/caught-by-behavior-how-orca-sensor-exposed-a-cloud-intrusion-in-real-time/">Primary source · Orca Security</a></div>
+                <div class="card-links"><a class="primary-link" href="https://wp-rocket.me/press/">Primary source · wp-rocket.me</a></div>
               </div>
             </article>
             
@@ -4365,47 +4226,47 @@
             
 
             <article class="threat-card priority-high"
-              data-source="Ubuntu Security Notices"
-              data-country="Global"
-              data-type="Product Security"
-              data-topics="Linux, Microsoft, VMware, Vulnerability"
+              data-source="Infosecurity Magazine"
+              data-country="United Kingdom"
+              data-type="News"
+              data-topics=""
               data-priority="High"
-              data-confidence="High"
-              data-japan="None"
+              data-confidence="Medium"
+              data-japan="High"
               data-ioc="no"
               data-apt="no"
-              data-search-tags="Action NOW"
+              data-search-tags="Action NOW Japan/Asia"
               data-priority-score="68"
-              data-soc-score="51"
-              data-confidence-score="98"
+              data-soc-score="56"
+              data-confidence-score="53"
               data-focus-rank="3"
-              data-date="1795509658">
+              data-date="1796122800">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">High</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://ubuntu.com/security/notices">Ubuntu Security Notices</a>
+                  <a class="source" href="https://www.infosecurity-magazine.com/">Infosecurity Magazine</a>
                 </div>
-                <h2><a href="https://ubuntu.com/security/notices/USN-9167-3" target="_blank" rel="noopener noreferrer">USN-9167-3: Linux kernel vulnerabilities</a></h2>
+                <h2><a href="https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/" target="_blank" rel="noopener noreferrer">Japanese Power Generation Giant JERA Reveals Breach</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>68</b>Priority</span>
-                  <span><b>51</b>SOC value</span>
-                  <span><b>98</b>Confidence</span>
-                  <span><b>24</b>Context</span>
+                  <span><b>56</b>SOC value</span>
+                  <span><b>53</b>Confidence</span>
+                  <span><b>0</b>Context</span>
                   <span><b>3</b>incident / breach</span>
-                  <span><b>2</b>Refs</span>
+                  <span><b>1</b>Refs</span>
                   <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Vulnerability</span><span class="tag">Patch</span><span class="tag">Threat Intel</span><span class="tag">Endpoint</span><span class="tag">Network</span><span class="topic">Linux</span><span class="topic">Microsoft</span><span class="topic">VMware</span><span class="topic">Vulnerability</span></div>
+                <div class="labels"><span class="tag">Threat Intel</span></div>
                 <div class="evidence">
-                  <span>focus: incident / breach, EN attack activity, target and impact context, compound vulnerability exploit impact detection context, indicator context, uncertain reporting, reported by 2 sources, primary references 1</span>
-                  <span>Global · Product Security · Primary</span>
+                  <span>focus: incident / breach, EN attack activity, EN Japan/Asia relevance, EN critical sector, Japan related, critical sector, primary references 1</span>
+                  <span>United Kingdom · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://ubuntu.com/security/notices/USN-9167-3">Primary source · Ubuntu Security Notices</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.mkultraman.com/japan-cybersecurity-tracker/">Primary source · mkultraman.com</a></div>
               </div>
             </article>
             
@@ -4503,6 +4364,144 @@
             
 
             <article class="threat-card priority-high"
+              data-source="SecurityWeek"
+              data-country="United States"
+              data-type="News"
+              data-topics="Vulnerability"
+              data-priority="High"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="68"
+              data-soc-score="45"
+              data-confidence-score="78"
+              data-focus-rank="5"
+              data-date="1796122797">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">High</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://www.securityweek.com/">SecurityWeek</a>
+                </div>
+                <h2><a href="https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/" target="_blank" rel="noopener noreferrer">Critical WordPress WP Rocket Vulnerability Exploited Days After Patching</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>68</b>Priority</span>
+                  <span><b>45</b>SOC value</span>
+                  <span><b>78</b>Confidence</span>
+                  <span><b>25</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>2</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Vulnerability</span><span class="tag">Threat Intel</span><span class="topic">Vulnerability</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, campaign priority, coherent attack event, indicator context, primary references 2</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://wp-rocket.me/docs/wp-rocket-security-advisory-and-mitigation-steps-for-cve-2026-125812/">Primary source · wp-rocket.me</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-high"
+              data-source="SecurityWeek"
+              data-country="United States"
+              data-type="News"
+              data-topics="Vulnerability, Exploit, Data Breach"
+              data-priority="High"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="67"
+              data-soc-score="52"
+              data-confidence-score="72"
+              data-focus-rank="5"
+              data-date="1796124136">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">High</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://www.securityweek.com/">SecurityWeek</a>
+                </div>
+                <h2><a href="https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/" target="_blank" rel="noopener noreferrer">React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>67</b>Priority</span>
+                  <span><b>52</b>SOC value</span>
+                  <span><b>72</b>Confidence</span>
+                  <span><b>34</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Vulnerability</span><span class="tag">Threat Intel</span><span class="tag">Exploit</span><span class="tag">Threat Actor</span><span class="tag">Data Breach</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span><span class="topic">Data Breach</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, campaign priority, coherent attack event, target and impact context, primary references 1</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft">Primary source · cloudsek.com</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-high"
+              data-source="HackRead"
+              data-country="Global"
+              data-type="News"
+              data-topics="AI Security, Malware"
+              data-priority="High"
+              data-confidence="High"
+              data-japan="None"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Action NOW"
+              data-priority-score="67"
+              data-soc-score="52"
+              data-confidence-score="72"
+              data-focus-rank="5"
+              data-date="1796051837">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">High</span>
+                    <time>2026/12/01</time>
+                  </div>
+                  <a class="source" href="https://hackread.com/">HackRead</a>
+                </div>
+                <h2><a href="https://hackread.com/trojanpony-notepad-updater-mopsstealer/" target="_blank" rel="noopener noreferrer">TrojanPony Campaign Uses Notepad++ Updater to Spread MopsStealer</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>67</b>Priority</span>
+                  <span><b>52</b>SOC value</span>
+                  <span><b>72</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
+                  <span><b>1</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">AI Security</span><span class="tag">Security</span><span class="tag">Malware</span><span class="tag">Threat Intel</span><span class="topic">AI Security</span><span class="topic">Malware</span></div>
+                <div class="evidence">
+                  <span>focus: attack campaign / intrusion, campaign priority, coherent attack event, target and impact context, primary references 1</span>
+                  <span>Global · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="https://www.air.security/blog-posts/trojanpony">Primary source · air.security</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-high"
               data-source="Bleeping Computer"
               data-country="United States"
               data-type="News"
@@ -4549,47 +4548,47 @@
             
 
             <article class="threat-card priority-high"
-              data-source="Infosecurity Magazine"
-              data-country="United Kingdom"
+              data-source="HackRead"
+              data-country="Global"
               data-type="News"
-              data-topics="Cisco, Vulnerability"
+              data-topics="AI Security, Vulnerability, Cloud"
               data-priority="High"
-              data-confidence="Medium"
+              data-confidence="High"
               data-japan="None"
               data-ioc="no"
               data-apt="no"
               data-search-tags="Action NOW"
               data-priority-score="67"
-              data-soc-score="51"
-              data-confidence-score="59"
-              data-focus-rank="4"
-              data-date="1795428000">
+              data-soc-score="46"
+              data-confidence-score="73"
+              data-focus-rank="5"
+              data-date="1796071810">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">High</span>
-                    <time>2026/11/23</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://www.infosecurity-magazine.com/">Infosecurity Magazine</a>
+                  <a class="source" href="https://hackread.com/">HackRead</a>
                 </div>
-                <h2><a href="https://www.infosecurity-magazine.com/news/critical-cisco-expressway-flaw/" target="_blank" rel="noopener noreferrer">Critical Cisco Expressway Flaw Exploited in Attacks</a></h2>
+                <h2><a href="https://hackread.com/react2keys-steals-50000-credentials-react2shell-flaw/" target="_blank" rel="noopener noreferrer">React2Keys Campaign Steals Over 50,000 Credentials Using React2Shell Flaw</a></h2>
                 <div class="scores" aria-label="Article scores">
                   <span><b>67</b>Priority</span>
-                  <span><b>51</b>SOC value</span>
-                  <span><b>59</b>Confidence</span>
-                  <span><b>22</b>Context</span>
-                  <span><b>4</b>active exploitation</span>
+                  <span><b>46</b>SOC value</span>
+                  <span><b>73</b>Confidence</span>
+                  <span><b>26</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
+                  <span><b>2</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Vulnerability</span><span class="topic">Cisco</span><span class="topic">Vulnerability</span></div>
+                <div class="labels"><span class="tag">AI Security</span><span class="tag">Security</span><span class="tag">Vulnerability</span><span class="tag">Threat Intel</span><span class="tag">Cloud</span><span class="topic">AI Security</span><span class="topic">Vulnerability</span><span class="topic">Cloud</span></div>
                 <div class="evidence">
-                  <span>focus: active exploitation, EN active exploit/PoC/zero-day, active exploitation priority, target and impact context, vulnerability exploitation context, primary references 1</span>
-                  <span>United Kingdom · News · Secondary</span>
+                  <span>focus: attack campaign / intrusion, campaign priority, coherent attack event, target and impact context, primary references 2</span>
+                  <span>Global · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://f6.security/media-center/press-releases/cisco-vulnerability-exploitation/">Primary source · f6.security</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft">Primary source · cloudsek.com</a></div>
               </div>
             </article>
             
@@ -4824,52 +4823,6 @@
             </article>
             
 
-            <article class="threat-card priority-high"
-              data-source="Security Affairs"
-              data-country="Italy"
-              data-type="News"
-              data-topics="Data Breach"
-              data-priority="High"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Action NOW"
-              data-priority-score="62"
-              data-soc-score="44"
-              data-confidence-score="72"
-              data-focus-rank="5"
-              data-date="1795461257">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">High</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://securityaffairs.com/">Security Affairs</a>
-                </div>
-                <h2><a href="https://securityaffairs.com/203851/data-breach/cleverbridge-confirms-attackers-copied-payment-card-data-from-its-platform.html" target="_blank" rel="noopener noreferrer">Cleverbridge Confirms Attackers Copied Payment Card Data From Its Platform</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>62</b>Priority</span>
-                  <span><b>44</b>SOC value</span>
-                  <span><b>72</b>Confidence</span>
-                  <span><b>26</b>Context</span>
-                  <span><b>5</b>attack campaign / intrusion</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Data Breach</span><span class="tag">Threat Intel</span><span class="topic">Data Breach</span></div>
-                <div class="evidence">
-                  <span>focus: attack campaign / intrusion, campaign priority, coherent attack event, target and impact context, primary references 1</span>
-                  <span>Italy · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://grow.cleverbridge.com/incident-update">Primary source · grow.cleverbridge.com</a></div>
-              </div>
-            </article>
-            
-
             <article class="threat-card priority-medium"
               data-source="SecurityWeek"
               data-country="United States"
@@ -4912,6 +4865,52 @@
                   <span>United States · News · Secondary</span>
                 </div>
                 <div class="card-links"><a class="primary-link" href="https://www.drupal.org/sa-core-2026-019">Primary source · Drupal Security</a></div>
+              </div>
+            </article>
+            
+
+            <article class="threat-card priority-medium"
+              data-source="Bleeping Computer"
+              data-country="United States"
+              data-type="News"
+              data-topics="Data Breach"
+              data-priority="Medium"
+              data-confidence="Medium"
+              data-japan="High"
+              data-ioc="no"
+              data-apt="no"
+              data-search-tags="Japan/Asia"
+              data-priority-score="58"
+              data-soc-score="47"
+              data-confidence-score="55"
+              data-focus-rank="3"
+              data-date="1795965402">
+              <div class="card-rail"></div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <div>
+                    <span class="priority-label">Medium</span>
+                    <time>2026/11/30</time>
+                  </div>
+                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
+                </div>
+                <h2><a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/" target="_blank" rel="noopener noreferrer">New Balance Japan suffers breach exposing 3.7 million customer records</a></h2>
+                <div class="scores" aria-label="Article scores">
+                  <span><b>58</b>Priority</span>
+                  <span><b>47</b>SOC value</span>
+                  <span><b>55</b>Confidence</span>
+                  <span><b>0</b>Context</span>
+                  <span><b>3</b>incident / breach</span>
+                  <span><b>2</b>Refs</span>
+                  <span><b>1</b>Primary</span>
+                  
+                </div>
+                <div class="labels"><span class="tag">Security</span><span class="tag">Data Breach</span><span class="topic">Data Breach</span></div>
+                <div class="evidence">
+                  <span>focus: incident / breach, EN attack activity, EN Japan/Asia relevance, Japan related, reported by 2 sources, primary references 1</span>
+                  <span>United States · News · Secondary</span>
+                </div>
+                <div class="card-links"><a class="primary-link" href="http://company.newbalance.jp/press/2026/p-74134">Primary source · company.newbalance.jp</a><span class="related">Also reported by Infosecurity Magazine</span></div>
               </div>
             </article>
             
@@ -5009,52 +5008,6 @@
             
 
             <article class="threat-card priority-medium"
-              data-source="Bleeping Computer"
-              data-country="United States"
-              data-type="News"
-              data-topics="Data Breach"
-              data-priority="Medium"
-              data-confidence="Medium"
-              data-japan="High"
-              data-ioc="no"
-              data-apt="no"
-              data-search-tags="Japan/Asia"
-              data-priority-score="57"
-              data-soc-score="47"
-              data-confidence-score="58"
-              data-focus-rank="3"
-              data-date="1795529377">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Medium</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
-                </div>
-                <h2><a href="https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/" target="_blank" rel="noopener noreferrer">McDonald&#x27;s Japan data breach exposes customer location information</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>57</b>Priority</span>
-                  <span><b>47</b>SOC value</span>
-                  <span><b>58</b>Confidence</span>
-                  <span><b>0</b>Context</span>
-                  <span><b>3</b>incident / breach</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  
-                </div>
-                <div class="labels"><span class="tag">Security</span><span class="tag">Data Breach</span><span class="topic">Data Breach</span></div>
-                <div class="evidence">
-                  <span>focus: incident / breach, EN attack activity, EN Japan/Asia relevance, Japan related, primary references 1</span>
-                  <span>United States · News · Secondary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://security.macnica.co.jp/blog/2026/11/web-incidents2026-oct2.html">Primary source · Macnica Security Research Center</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-medium"
               data-source="The Record"
               data-country="United States"
               data-type="News"
@@ -5101,47 +5054,47 @@
             
 
             <article class="threat-card priority-medium"
-              data-source="Bleeping Computer"
+              data-source="The HackersNews"
               data-country="United States"
               data-type="News"
-              data-topics="Data Breach"
+              data-topics="AI Security"
               data-priority="Medium"
               data-confidence="Medium"
-              data-japan="High"
+              data-japan="None"
               data-ioc="no"
               data-apt="no"
-              data-search-tags="Japan/Asia"
-              data-priority-score="54"
-              data-soc-score="45"
-              data-confidence-score="53"
+              data-search-tags=""
+              data-priority-score="57"
+              data-soc-score="42"
+              data-confidence-score="67"
               data-focus-rank="3"
-              data-date="1795965402">
+              data-date="1796106408">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Medium</span>
-                    <time>2026/11/30</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://www.bleepingcomputer.com/">Bleeping Computer</a>
+                  <a class="source" href="https://thehackernews.com/">The HackersNews</a>
                 </div>
-                <h2><a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/" target="_blank" rel="noopener noreferrer">New Balance Japan suffers breach exposing 3.7 million customer records</a></h2>
+                <h2><a href="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html" target="_blank" rel="noopener noreferrer">Hackers Breach Canada&#x27;s Military Export Permit System in Suspected AI-Assisted Attack</a></h2>
                 <div class="scores" aria-label="Article scores">
-                  <span><b>54</b>Priority</span>
-                  <span><b>45</b>SOC value</span>
-                  <span><b>53</b>Confidence</span>
+                  <span><b>57</b>Priority</span>
+                  <span><b>42</b>SOC value</span>
+                  <span><b>67</b>Confidence</span>
                   <span><b>0</b>Context</span>
                   <span><b>3</b>incident / breach</span>
                   <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
+                  <span><b>3</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Security</span><span class="tag">Data Breach</span><span class="topic">Data Breach</span></div>
+                <div class="labels"><span class="tag">AI Security</span><span class="topic">AI Security</span></div>
                 <div class="evidence">
-                  <span>focus: incident / breach, EN attack activity, EN Japan/Asia relevance, Japan related, primary references 1</span>
+                  <span>focus: incident / breach, EN attack activity, EN critical sector, critical sector, primary references 3</span>
                   <span>United States · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="http://company.newbalance.jp/press/2026/p-74134">Primary source · company.newbalance.jp</a></div>
+                <div class="card-links"><a class="primary-link" href="https://international.canada.ca/en/global-affairs/corporate/reports/export-import-controls/strategic-goods-2025">Primary source · international.canada.ca</a></div>
               </div>
             </article>
             
@@ -5193,47 +5146,47 @@
             
 
             <article class="threat-card priority-medium"
-              data-source="Rapid7"
-              data-country="United States"
-              data-type="Vendor"
-              data-topics=""
+              data-source="Infosecurity Magazine"
+              data-country="United Kingdom"
+              data-type="News"
+              data-topics="AI Security"
               data-priority="Medium"
-              data-confidence="High"
+              data-confidence="Medium"
               data-japan="None"
               data-ioc="no"
               data-apt="no"
               data-search-tags=""
-              data-priority-score="52"
-              data-soc-score="42"
-              data-confidence-score="98"
+              data-priority-score="50"
+              data-soc-score="45"
+              data-confidence-score="53"
               data-focus-rank="3"
-              data-date="1795535485">
+              data-date="1796137200">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Medium</span>
-                    <time>2026/11/25</time>
+                    <time>2026/12/02</time>
                   </div>
-                  <a class="source" href="https://www.rapid7.com/blog/">Rapid7</a>
+                  <a class="source" href="https://www.infosecurity-magazine.com/">Infosecurity Magazine</a>
                 </div>
-                <h2><a href="https://www.rapid7.com/blog/post/dr-comparing-mdr-providers-scorecard" target="_blank" rel="noopener noreferrer">How to compare MDR providers when every proposal looks promising</a></h2>
+                <h2><a href="https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/" target="_blank" rel="noopener noreferrer">Canada Detects Suspected AI-Enabled Intrusions in Government Networks</a></h2>
                 <div class="scores" aria-label="Article scores">
-                  <span><b>52</b>Priority</span>
-                  <span><b>42</b>SOC value</span>
-                  <span><b>98</b>Confidence</span>
-                  <span><b>0</b>Context</span>
+                  <span><b>50</b>Priority</span>
+                  <span><b>45</b>SOC value</span>
+                  <span><b>53</b>Confidence</span>
+                  <span><b>9</b>Context</span>
                   <span><b>3</b>incident / breach</span>
                   <span><b>1</b>Refs</span>
                   <span><b>1</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Research</span><span class="tag">Detection</span><span class="tag">Incident Response</span></div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">AI Security</span><span class="topic">AI Security</span></div>
                 <div class="evidence">
-                  <span>focus: incident / breach, EN IOC/detection/hunting, EN detection/analysis, primary references 1</span>
-                  <span>United States · Vendor · Primary</span>
+                  <span>focus: incident / breach, EN attack activity, EN critical sector, detection evidence context, critical sector, primary references 1</span>
+                  <span>United Kingdom · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.rapid7.com/blog/post/dr-comparing-mdr-providers-scorecard">Primary source · Rapid7</a></div>
+                <div class="card-links"><a class="primary-link" href="https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html">Primary source · canada.ca</a></div>
               </div>
             </article>
             
@@ -5285,93 +5238,47 @@
             
 
             <article class="threat-card priority-medium"
-              data-source="Wordfence Intelligence"
+              data-source="Dark Reading"
               data-country="United States"
-              data-type="Research"
-              data-topics="Supply Chain, Vulnerability, Exploit, Malware"
+              data-type="News"
+              data-topics="Supply Chain, Malware, AI Security"
               data-priority="Medium"
-              data-confidence="High"
+              data-confidence="Low"
               data-japan="None"
               data-ioc="no"
               data-apt="no"
               data-search-tags=""
-              data-priority-score="47"
-              data-soc-score="39"
-              data-confidence-score="86"
-              data-focus-rank="3"
-              data-date="1795453940">
+              data-priority-score="41"
+              data-soc-score="47"
+              data-confidence-score="36"
+              data-focus-rank="5"
+              data-date="1796053730">
               <div class="card-rail"></div>
               <div class="card-body">
                 <div class="card-meta">
                   <div>
                     <span class="priority-label">Medium</span>
-                    <time>2026/11/24</time>
+                    <time>2026/12/01</time>
                   </div>
-                  <a class="source" href="https://www.wordfence.com/blog/">Wordfence Intelligence</a>
+                  <a class="source" href="https://www.darkreading.com/">Dark Reading</a>
                 </div>
-                <h2><a href="https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold/" target="_blank" rel="noopener noreferrer">Supply Chain Compromise Backdoors Six WP connect Plugins, Blocked by WordPress.org’s Release Hold</a></h2>
+                <h2><a href="https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos" target="_blank" rel="noopener noreferrer">&#x27;TrojanPony&#x27; Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos</a></h2>
                 <div class="scores" aria-label="Article scores">
-                  <span><b>47</b>Priority</span>
-                  <span><b>39</b>SOC value</span>
-                  <span><b>86</b>Confidence</span>
-                  <span><b>0</b>Context</span>
-                  <span><b>3</b>incident / breach</span>
+                  <span><b>41</b>Priority</span>
+                  <span><b>47</b>SOC value</span>
+                  <span><b>36</b>Confidence</span>
+                  <span><b>18</b>Context</span>
+                  <span><b>5</b>attack campaign / intrusion</span>
                   <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
+                  <span><b>0</b>Primary</span>
                   
                 </div>
-                <div class="labels"><span class="tag">Vulnerability</span><span class="tag">Threat Intel</span><span class="tag">Exploit</span><span class="tag">Application Security</span><span class="tag">Malware</span><span class="topic">Supply Chain</span><span class="topic">Vulnerability</span><span class="topic">Exploit</span><span class="topic">Malware</span></div>
+                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Malware</span><span class="tag">Supply Chain</span><span class="tag">AI Security</span><span class="topic">Supply Chain</span><span class="topic">Malware</span><span class="topic">AI Security</span></div>
                 <div class="evidence">
-                  <span>focus: incident / breach, EN attack activity, primary references 1</span>
-                  <span>United States · Research · Primary</span>
+                  <span>focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, primary source not found</span>
+                  <span>United States · News · Secondary</span>
                 </div>
-                <div class="card-links"><a class="primary-link" href="https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold/">Primary source · Wordfence Intelligence</a></div>
-              </div>
-            </article>
-            
-
-            <article class="threat-card priority-medium"
-              data-source="NVISO Labs"
-              data-country="Belgium"
-              data-type="Vendor"
-              data-topics="Malware"
-              data-priority="Medium"
-              data-confidence="High"
-              data-japan="None"
-              data-ioc="yes"
-              data-apt="no"
-              data-search-tags="IOC"
-              data-priority-score="42"
-              data-soc-score="43"
-              data-confidence-score="95"
-              data-focus-rank="2"
-              data-date="1795448593">
-              <div class="card-rail"></div>
-              <div class="card-body">
-                <div class="card-meta">
-                  <div>
-                    <span class="priority-label">Medium</span>
-                    <time>2026/11/24</time>
-                  </div>
-                  <a class="source" href="https://blog.nviso.eu/">NVISO Labs</a>
-                </div>
-                <h2><a href="https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/" target="_blank" rel="noopener noreferrer">ARTEX leads to persistent ZQAgent backdoor</a></h2>
-                <div class="scores" aria-label="Article scores">
-                  <span><b>42</b>Priority</span>
-                  <span><b>43</b>SOC value</span>
-                  <span><b>95</b>Confidence</span>
-                  <span><b>0</b>Context</span>
-                  <span><b>2</b>IOC / detection evidence</span>
-                  <span><b>1</b>Refs</span>
-                  <span><b>1</b>Primary</span>
-                  <a class="indicator" href="iocs.html">IOC 11 · Domain, IPv4, MD5, SHA1, SHA256</a>
-                </div>
-                <div class="labels"><span class="tag">Threat Intel</span><span class="tag">Research</span><span class="tag">Malware</span><span class="topic">Malware</span></div>
-                <div class="evidence">
-                  <span>focus: IOC / detection evidence, EN attack activity, EN detection/analysis, IOC 11, primary references 1, IOC/detection-only priority cap</span>
-                  <span>Belgium · Vendor · Primary</span>
-                </div>
-                <div class="card-links"><a class="primary-link" href="https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/">Primary source · NVISO Labs</a></div>
+                <div class="card-links"></div>
               </div>
             </article>
             
