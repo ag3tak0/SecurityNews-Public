@@ -3,11 +3,67 @@
   <channel>
     <title>SOC Intelligence Digest</title>
     <link>https://ag3tak0.github.io/SecurityNews-Public</link>
-    <description>Seven-day operational threat intelligence and IOC reporting for SOC review. Coverage window: 2026/12/19 14:51 - 2026/12/26 14:51 JST. Article dates: 2026/12/19 - 2026/12/26 JST.</description>
+    <description>Seven-day operational threat intelligence and IOC reporting for SOC review. Coverage window: 2026/12/20 14:42 - 2026/12/27 14:42 JST. Article dates: 2026/12/21 - 2026/12/27 JST.</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:51:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:42:17 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://ag3tak0.github.io/SecurityNews-Public/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/020600</link>
+      <guid isPermaLink="true">https://piyolog.hatenadiary.jp/entry/2026/12/27/020600</guid>
+      <pubDate>Sat, 26 Dec 2026 17:06:00 GMT</pubDate>
+      <description>Source: piyolog / Source attributes: Japan / Vendor / Primary / Categories: AI Security, Vulnerability, Exploit, Threat Intel, Identity, Incident Response / Topics: Microsoft, AI Security, Vulnerability, Exploit, Identity / Priority: Critical (100) / SOC: 100 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN attack activity, EN IOC/detection/hunting, EN Japan/Asia relevance, JA attack activity, JA IOC/detection/hunting, JA active exploit/PoC/zero-day, JA Japan/Asia relevance, campaign priority, coherent attack event, target and impact context, Japan related, primary references 1 / Summary: 2026年10月31日、GoogleはAIエージェントを使う攻撃のフレームワークを扱う記事の題名に「Agentic Offensive Frameworks」の語を使いました。略語の「AOF」とともに公的機関や企業の文書でも使われていますが、意図や指す対象は組織によって異なります。ここでは関連する情報をまとめます。 AOFとは何か AOF(Agentic Offensive Framework)はLLMで動くAIエージェントを使い、偵察や脆弱性の悪用といった攻撃側の活動の段階を自動化するフレームワークを指して使われる呼び名。定義は各組織がそれぞれの言葉で示している(出典: 5, 37, 38)。 AOFの代表例にARTEXやCairnなどが挙げられる。開発元がペネトレーションテスト用などと説明するものも含まれ、ARTEXの著作権者を名乗るThreatBookは同ツールを組織の攻撃対象領域や脆弱性を見つけるために設計した「autonomous offensive framework」と説明している(出典: 32)。開発元はCairnを汎用の探索エンジンと位置づけている(出典: 31)。 piyolog.hatenadiary.jp piyolog.hatenadiary.jp また、Shadowserver Foundationはスキャン対象のフレームワークすべてが悪意あるものではな / Primary source: piyolog https://piyolog.hatenadiary.jp/entry/2026/12/27/020600 / Primary source age: 0 days</description>
+      <source url="https://piyolog.hatenadiary.jp/">piyolog</source>
+      <category>AI Security</category>
+      <category>Vulnerability</category>
+      <category>Exploit</category>
+      <category>Threat Intel</category>
+      <category>Identity</category>
+      <category>Incident Response</category>
+    </item>
+    <item>
+      <title>ベネッセの会員サイトへの不正アクセスについてまとめてみた</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/011149</link>
+      <guid isPermaLink="true">https://piyolog.hatenadiary.jp/entry/2026/12/27/011149</guid>
+      <pubDate>Sat, 26 Dec 2026 16:11:49 GMT</pubDate>
+      <description>Source: piyolog / Source attributes: Japan / Vendor / Primary / Categories: Threat Intel, Data Breach, Incident Response / Topics: Data Breach / Priority: Critical (100) / SOC: 100 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, JA attack activity, JA detection/analysis, campaign priority, coherent attack event, target and impact context, detection evidence context, Japan source, primary references 1 / Summary: 2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、安全確認のため個人向けと学校向けの全てのデジタルサービスを停止すると公表。詳細は調査中としている *1 (出典: 1)。 停止の開始時刻や再開の見込みはサービスごとに異なる。学校向けにC4thなどを提供するEDUCOMも一部のサービスを停止した。主な状況は次のとおり(出典: 1, 2, 3, 4, 5, 6, 7, 13, 14, 15, 16)。 サービス 停止の開始 再開の見込み 進研ゼミ、こどもちゃれんじなど個人向け 12月24日 記載なし(高校講座は決まり次第案内) Classi 12月24日午後10時14分 2027年1月5日頃まで停止 ベネッセ校務クラウド ・12月25日の一覧に掲載 ・学校の掲載では12月28日午前10時頃から *2 1月5日頃まで停止 停止対象の一覧にあるその他のサービス 12月24日の検知を受けて停止 1月5日頃まで停止 ミライシード 記載なし 安全性が確認され次第順次再開(12月26日時点の表示) tetoru 12月24日午後10時30分頃 / Primary source: piyolog https://piyolog.hatenadiary.jp/entry/2026/12/27/011149 / Primary source age: 0 days</description>
+      <source url="https://piyolog.hatenadiary.jp/">piyolog</source>
+      <category>Threat Intel</category>
+      <category>Data Breach</category>
+      <category>Incident Response</category>
+    </item>
+    <item>
+      <title>2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/27/010343</link>
+      <guid isPermaLink="true">https://piyolog.hatenadiary.jp/entry/2026/12/27/010343</guid>
+      <pubDate>Sat, 26 Dec 2026 16:03:43 GMT</pubDate>
+      <description>Source: piyolog / Source attributes: Japan / Vendor / Primary / Categories: APT, Exploit, Malware, Threat Actor, Threat Intel, Incident Response / Topics: Kimsuky, Apple/iOS, APT, Exploit, Malware / Priority: Critical (100) / SOC: 100 / Confidence: High (100) / Focus: APT / targeted campaign (rank 6) / Reference count: 1 / Reasons: focus: APT / targeted campaign, EN IOC/detection/hunting, EN detection/analysis, EN Japan/Asia relevance, JA attack activity, JA IOC/detection/hunting, JA detection/analysis, JA targeted/APT/state-backed, JA Japan/Asia relevance, APT/campaign priority, IOC 8, coherent attack event, target and impact context, detection evidence context, indicator context, Japan related, primary references 1 / Summary: 2026年12月25日、外交に関わる国会関係者やジャーナリストらを標的にした、北朝鮮の攻撃グループKimsukyとみられるサイバー攻撃が相次いでいると報じられました。ここでは関連する情報をまとめます。 2026年に日本を狙った攻撃の観測 2026年は上半期以降に日本を狙った攻撃の観測が公表、報道されている(出典: 1, 5, 8, 9)。国会関係者らを狙う攻撃は12月も続いているとされる(出典: 8, 9)。 国会関係者らを狙う攻撃では関係者を名乗るメールで信用させ、文書に見せかけたファイルを開かせるとされる(出典: 8, 9)。ENKI、JPCERT/CC、Geniansが分析した攻撃ではLNK(ショートカット)ファイルが使われ、実行するとスクリプトが段階的に取得されて定期実行が仕込まれ、正規の遠隔操作ソフトの導入や情報の収集に進む(出典: 1, 5, 6)。 時期ごとの観測は次のとおり。 時期 観測を公表した主体 標的 確認された内容 2026年上半期 ENKI(出典: 5) 韓国と日本 LNKファイルを起点にメールやキー入力などを収集 2026年7月以降 日本テレビの報道が伝えた分析会社の観測(出典: 8, 9) 国会関係者、ジャーナリスト、研究者など ・少なくとも10台近くのパソコンに遠隔操作ソフト *1 (出典: 8) ・ファイルを盗み取った痕跡 2026年8月から9月( / Primary source: piyolog https://piyolog.hatenadiary.jp/entry/2026/12/27/010343 / Primary source age: 0 days</description>
+      <source url="https://piyolog.hatenadiary.jp/">piyolog</source>
+      <category>APT</category>
+      <category>Exploit</category>
+      <category>Malware</category>
+      <category>Threat Actor</category>
+      <category>Threat Intel</category>
+      <category>Incident Response</category>
+    </item>
+    <item>
+      <title>Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan</title>
+      <link>https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html</link>
+      <guid isPermaLink="true">https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html</guid>
+      <pubDate>Sat, 26 Dec 2026 14:24:13 GMT</pubDate>
+      <description>Source: Security Affairs / Source attributes: Italy / News / Secondary / Categories: Security, Malware, APT, Threat Intel, Identity, Endpoint, Detection, Incident Response, Threat Actor / Topics: Lazarus Group, Microsoft, Malware, APT, Identity / Priority: Critical (100) / SOC: 100 / Confidence: High (85) / Focus: APT / targeted campaign (rank 6) / Reference count: 1 / Reasons: focus: APT / targeted campaign, EN attack activity, EN detection/analysis, EN Japan/Asia relevance, APT/campaign priority, IOC 19, linked IOC evidence, Japan related, primary references 1 / Summary: Gen tracked a Lazarus intrusion in Japan, uncovering a rewritten BLINDINGCAN backdoor, sideloaded malware and browser credential theft tools. Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside. In November 2026, the company’s telemetry flagged unknown code inside a Windows […] / Primary source: Gendigital https://www.gendigital.com/blog/insights/research/lazarus-blindingcan-attack-chain</description>
+      <source url="https://securityaffairs.com/">Security Affairs</source>
+      <category>Security</category>
+      <category>Malware</category>
+      <category>APT</category>
+      <category>Threat Intel</category>
+      <category>Identity</category>
+      <category>Endpoint</category>
+      <category>Detection</category>
+      <category>Incident Response</category>
+      <category>Threat Actor</category>
+    </item>
     <item>
       <title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</title>
       <link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
@@ -120,7 +176,7 @@
       <link>https://piyolog.hatenadiary.jp/entry/2026/12/23/103620</link>
       <guid isPermaLink="true">https://piyolog.hatenadiary.jp/entry/2026/12/23/103620</guid>
       <pubDate>Wed, 23 Dec 2026 01:36:20 GMT</pubDate>
-      <description>Source: piyolog / Source attributes: Japan / Vendor / Primary / Categories: Vulnerability, Exploit, Threat Intel, Data Breach, AI Security, Network / Topics: Network Edge, Vulnerability, Exploit, Data Breach, AI Security / Priority: Critical (100) / SOC: 100 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN Japan/Asia relevance, JA attack activity, JA detection/analysis, JA Japan/Asia relevance, JA critical sector, campaign priority, coherent attack event, target and impact context, uncertain reporting, Japan related, critical sector, primary references 1 / Summary: 2026年11月以降、不正アクセスの防止などを理由に年末年始のサービスを停止する告知が国内の企業や大学、自治体などから相次いでいます。ここでは関連する情報をまとめます。 10月の注意喚起で不要な公開機能の停止を提示 10月7日から9日にかけて、個人情報保護委員会、JPCERT/CC、国家サイバー統括室、IPAは国内組織で相次ぐ不正アクセスを受けた注意喚起などを公表(出典: 5, 6, 7, 8)。 piyolog.hatenadiary.jp このうちJPCERT/CCは業務上必要のないサービスや機能がインターネットに公開されている場合の公開停止を、国家サイバー統括室は利用していないシステムや機能の停止、削除を対策に挙げていた(出典: 6, 7)。国家サイバー統括室は11月5日にもウェブサイトやモバイルアプリの対策を公表し、不要な公開機能の停止や制限を示した(出典: 10)。 10月26日には医薬品医療機器総合機構(PMDA)がセキュリティ対策方針を公表。重大な脆弱性が確認された場合など緊急の予防的措置が必要なときは十分な事前の知らせができないまま情報システムの全部または一部を一時停止することがあるとした(出典: 9)。 年末年始の注意喚起に先行した停止告知 後述の一覧にまとめた85組織のうち告知日が分かる中で最も早いのは11月19日の ZENKIGEN 。採用DXサービス「har / Primary source: piyolog https://piyolog.hatenadiary.jp/entry/2026/12/23/103620 / Primary source age: 0 days</description>
+      <description>Source: piyolog / Source attributes: Japan / Vendor / Primary / Categories: Vulnerability, Exploit, Threat Intel, Data Breach, AI Security, Network / Topics: Network Edge, Vulnerability, Exploit, Data Breach, AI Security / Priority: Critical (100) / SOC: 100 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN Japan/Asia relevance, JA attack activity, JA detection/analysis, JA Japan/Asia relevance, JA critical sector, campaign priority, coherent attack event, target and impact context, uncertain reporting, Japan related, critical sector, primary references 1 / Summary: 2026年11月以降、不正アクセスの防止などを理由に年末年始のサービスを停止する案内が国内の企業や大学、自治体などから相次いでいます。ここでは関連する情報をまとめます。 10月の注意喚起で不要な公開機能の停止を提示 10月7日から9日にかけて、個人情報保護委員会、JPCERT/CC、国家サイバー統括室、IPAは国内組織で相次ぐ不正アクセスを受けた注意喚起などを公表(出典: 5, 6, 7, 8)。 piyolog.hatenadiary.jp このうちJPCERT/CCは業務上必要のないサービスや機能がインターネットに公開されている場合の公開停止を、国家サイバー統括室は利用していないシステムや機能の停止、削除を対策に挙げていた(出典: 6, 7)。国家サイバー統括室は11月5日にもウェブサイトやモバイルアプリの対策を公表し、不要な公開機能の停止や制限を示した(出典: 10)。 10月26日には医薬品医療機器総合機構(PMDA)がセキュリティ対策方針を公表。重大な脆弱性が確認された場合など緊急の予防的措置が必要なときは十分な事前の知らせができないまま情報システムの全部または一部を一時停止することがあるとした(出典: 9)。 相次ぐ年末年始の停止公表 後述の一覧にまとめた120組織のうち公表日が分かる中で最も早いのは11月19日の ZENKIGEN 。採用DXサービス「harutaka / Primary source: piyolog https://piyolog.hatenadiary.jp/entry/2026/12/23/103620 / Primary source age: 0 days</description>
       <source url="https://piyolog.hatenadiary.jp/">piyolog</source>
       <category>Vulnerability</category>
       <category>Exploit</category>
@@ -161,7 +217,7 @@
       <link>https://piyolog.hatenadiary.jp/entry/2026/12/22/215112</link>
       <guid isPermaLink="true">https://piyolog.hatenadiary.jp/entry/2026/12/22/215112</guid>
       <pubDate>Tue, 22 Dec 2026 12:51:12 GMT</pubDate>
-      <description>Source: piyolog / Source attributes: Japan / Vendor / Primary / Categories: Vulnerability, Exploit, Patch, Threat Actor, Cloud, Data Breach, Incident Response, Application Security / Topics: Cloud Security, Vulnerability, Exploit, Cloud, Data Breach / Priority: Critical (100) / SOC: 100 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN Japan/Asia relevance, JA attack activity, JA IOC/detection/hunting, JA detection/analysis, JA Japan/Asia relevance, campaign priority, coherent attack event, target and impact context, detection evidence context, compound vulnerability exploit impact detection context, Japan related, primary references 1 / Summary: 2026年12月22日、Movable Typeを開発するシックス・アパートは4件の脆弱性を修正したバージョンの提供を開始し、このうちCVE-2026-144980を悪用した攻撃を観測していると公表しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Movable TypeのリスティングフレームワークとData APIで4件の脆弱性が確認された。悪用が観測されているのはData APIの情報漏えいの脆弱性CVE-2026-144980。(出典: 1, 2) CVE 種別と該当機能 悪用時の影響 CVSS(基本値) 悪用状況 CVE-2026-144980 ・Data APIの一覧系エンドポイント ・セキュリティ関連の処理に対するレスポンスの違いに起因する情報漏えい(CWE-203) 非表示の情報を取得される *1 ・v4.0: 8.7 ・v3.0: 7.5(重要) 開発元が攻撃を観測 CVE-2026-139968 ・リスティングフレームワーク ・コードインジェクション(CWE-94) 任意のPerlコードを実行される ・v4.0: 9.3 ・v3.0: 9.8(緊急) - CVE-2026-154040 ・コンテンツフィールドのリスティングフレームワーク ・SQLインジェクション(CWE-89) 任意のSQLを実行される ・v4.0: 6.9 ・v3.0: / Primary source: piyolog https://piyolog.hatenadiary.jp/entry/2026/12/22/215112 / Primary source age: 0 days</description>
+      <description>Source: piyolog / Source attributes: Japan / Vendor / Primary / Categories: Vulnerability, Exploit, Patch, Threat Actor, Cloud, Data Breach, Application Security / Topics: Cloud Security, Vulnerability, Exploit, Cloud, Data Breach / Priority: Critical (100) / SOC: 100 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN Japan/Asia relevance, JA attack activity, JA IOC/detection/hunting, JA detection/analysis, JA Japan/Asia relevance, campaign priority, coherent attack event, target and impact context, detection evidence context, compound vulnerability exploit impact detection context, Japan related, primary references 1 / Summary: 2026年12月22日、Movable Typeを開発するシックス・アパートは4件の脆弱性を修正したバージョンの提供を開始しました。このうちCVE-2026-144980など2件を悪用した攻撃が観測されています。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Movable TypeのリスティングフレームワークとData APIで4件の脆弱性が確認された。悪用が観測されているのはData APIの情報漏えいの脆弱性CVE-2026-144980と、12月24日に観測が追記された任意のPerlコード実行の脆弱性CVE-2026-139968。(出典: 1, 2) CVE 種別と該当機能 悪用時の影響 CVSS(基本値) 悪用状況 CVE-2026-144980 ・Data APIの一覧系エンドポイント ・セキュリティ関連の処理に対するレスポンスの違いに起因する情報漏えい(CWE-203) 非表示の情報を取得される *1 ・v4.0: 8.7 ・v3.0: 7.5(重要) ・開発元が攻撃を観測 ・CISA KEVに登録 CVE-2026-139968 ・リスティングフレームワーク ・コードインジェクション(CWE-94) 任意のPerlコードを実行される ・v4.0: 9.3 ・v3.0: 9.8(緊急) 開発元が攻撃を観測 CVE-2026-154040 ・コンテン / Primary source: piyolog https://piyolog.hatenadiary.jp/entry/2026/12/22/215112 / Primary source age: 0 days</description>
       <source url="https://piyolog.hatenadiary.jp/">piyolog</source>
       <category>Vulnerability</category>
       <category>Exploit</category>
@@ -169,7 +225,6 @@
       <category>Threat Actor</category>
       <category>Cloud</category>
       <category>Data Breach</category>
-      <category>Incident Response</category>
       <category>Application Security</category>
     </item>
     <item>
@@ -297,6 +352,23 @@
       <category>Incident Response</category>
     </item>
     <item>
+      <title>Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser</title>
+      <link>https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html</link>
+      <guid isPermaLink="true">https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html</guid>
+      <pubDate>Mon, 21 Dec 2026 13:48:28 GMT</pubDate>
+      <description>Source: VirusTotal / Source attributes: Spain / Vendor / Primary / Categories: Vulnerability, Exploit, Malware, Threat Intel, Data Breach, Mobile, Endpoint, Detection, Cryptocurrency / Topics: Apple/iOS, Microsoft, Vulnerability, Exploit, Malware, Data Breach / Priority: Critical (100) / SOC: 100 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, EN detection/analysis, campaign priority, IOC 14, coherent attack event, target and impact context, primary references 1 / Summary: Coruna and DarkSword are two iOS exploit kits that have been public knowledge since March 2026, when Google Threat Intelligence Group described them. The code leaked soon after, and since then many different groups have been putting it on web pages. This week the topic is everywhere again: iVerify reported more infections from October to November, Kaspersky GReAT described a campaign that goes after crypto wallets and Instagram and Telegram accounts, and several researchers posted lists of hacked websites that serve the kits. What we want to show is something practical: what these pages look l / Primary source: VirusTotal https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html / Primary source age: 0 days</description>
+      <source url="https://blog.virustotal.com">VirusTotal</source>
+      <category>Vulnerability</category>
+      <category>Exploit</category>
+      <category>Malware</category>
+      <category>Threat Intel</category>
+      <category>Data Breach</category>
+      <category>Mobile</category>
+      <category>Endpoint</category>
+      <category>Detection</category>
+      <category>Cryptocurrency</category>
+    </item>
+    <item>
       <title>Microsoft’s Satya Nadella Asks If AI Is Breaking More Than It Builds</title>
       <link>https://thecyberexpress.com/satya-nadella-ai-cybersecurity-warning/</link>
       <guid isPermaLink="true">https://thecyberexpress.com/satya-nadella-ai-cybersecurity-warning/</guid>
@@ -348,23 +420,6 @@
       <category>Network</category>
       <category>Cryptocurrency</category>
       <category>Application Security</category>
-    </item>
-    <item>
-      <title>Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser</title>
-      <link>https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html</link>
-      <guid isPermaLink="true">https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html</guid>
-      <pubDate>Mon, 21 Dec 2026 13:48:28 GMT</pubDate>
-      <description>Source: VirusTotal / Source attributes: Spain / Vendor / Primary / Categories: Vulnerability, Exploit, Malware, Threat Intel, Data Breach, Mobile, Endpoint, Detection, Cryptocurrency / Topics: Apple/iOS, Microsoft, Vulnerability, Exploit, Malware, Data Breach / Priority: Critical (100) / SOC: 98 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, EN detection/analysis, campaign priority, IOC 4, coherent attack event, target and impact context, primary references 1 / Summary: Coruna and DarkSword are two iOS exploit kits that have been public knowledge since March 2026, when Google Threat Intelligence Group described them. The code leaked soon after, and since then many different groups have been putting it on web pages. This week the topic is everywhere again: iVerify reported more infections from October to November, Kaspersky GReAT described a campaign that goes after crypto wallets and Instagram and Telegram accounts, and several researchers posted lists of hacked websites that serve the kits. What we want to show is something practical: what these pages look l / Primary source: VirusTotal https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html / Primary source age: 0 days</description>
-      <source url="https://blog.virustotal.com">VirusTotal</source>
-      <category>Vulnerability</category>
-      <category>Exploit</category>
-      <category>Malware</category>
-      <category>Threat Intel</category>
-      <category>Data Breach</category>
-      <category>Mobile</category>
-      <category>Endpoint</category>
-      <category>Detection</category>
-      <category>Cryptocurrency</category>
     </item>
     <item>
       <title>November 2026: DWP Cyber Incident, Nitori Breach, and More</title>
@@ -480,17 +535,6 @@
       <category>Identity</category>
       <category>AI Security</category>
       <category>APT</category>
-    </item>
-    <item>
-      <title>Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</guid>
-      <pubDate>Sat, 19 Dec 2026 06:49:06 GMT</pubDate>
-      <description>Source: The HackersNews / Source attributes: United States / News / Secondary / Categories: Vulnerability, Exploit, Endpoint / Topics: Linux, Vulnerability, Exploit / Priority: Critical (100) / SOC: 87 / Confidence: High (74) / Focus: attack campaign / intrusion (rank 5) / Reference count: 2 / Reasons: focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, campaign priority, coherent attack event, target and impact context, vulnerability exploitation context, indicator context, reported by 2 sources, primary references 1 / Summary: The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux / Also reported by: Security Affairs / Primary source: CISA https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog / Primary source age: 1 days</description>
-      <source url="https://thehackernews.com/">The HackersNews</source>
-      <category>Vulnerability</category>
-      <category>Exploit</category>
-      <category>Endpoint</category>
     </item>
     <item>
       <title>ScyllaDB Cloud Breach Exposes Customer Data and Source Code</title>
@@ -636,6 +680,14 @@
       <category>Application Security</category>
     </item>
     <item>
+      <title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
+      <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</guid>
+      <pubDate>Sat, 26 Dec 2026 08:47:44 GMT</pubDate>
+      <description>Source: The HackersNews / Source attributes: United States / News / Secondary / Priority: Critical (96) / SOC: 89 / Confidence: High (74) / Focus: attack campaign / intrusion (rank 5) / Reference count: 2 / Reasons: focus: attack campaign / intrusion, EN attack activity, EN detection/analysis, campaign priority, coherent attack event, target and impact context, detection evidence context, reported by 2 sources, primary references 1 / Summary: Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led / Also reported by: Security Affairs / Primary source: nexi.it https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali</description>
+      <source url="https://thehackernews.com/">The HackersNews</source>
+    </item>
+    <item>
       <title>Voya Financial Discloses Data Breach Impacting Thousands</title>
       <link>https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/</link>
       <guid isPermaLink="true">https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/</guid>
@@ -696,10 +748,10 @@
       <link>https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/</link>
       <guid isPermaLink="true">https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/</guid>
       <pubDate>Wed, 23 Dec 2026 09:22:29 GMT</pubDate>
-      <description>Source: SecurityWeek / Source attributes: United States / News / Secondary / Categories: Zero-Day, Vulnerability, Threat Intel / Topics: Zero-Day, Vulnerability / Priority: Critical (91) / SOC: 63 / Confidence: High (78) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, EN detection/analysis, campaign priority, coherent attack event, primary references 2 / Summary: The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek . / Primary source: CISA https://www.cisa.gov/known-exploited-vulnerabilities-catalog</description>
+      <description>Source: SecurityWeek / Source attributes: United States / News / Secondary / Categories: Vulnerability, Zero-Day, Threat Intel / Topics: Vulnerability, Zero-Day / Priority: Critical (91) / SOC: 63 / Confidence: High (78) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN active exploit/PoC/zero-day, EN detection/analysis, campaign priority, coherent attack event, primary references 2 / Summary: The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek . / Primary source: CISA https://www.cisa.gov/known-exploited-vulnerabilities-catalog</description>
       <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <category>Zero-Day</category>
       <category>Vulnerability</category>
+      <category>Zero-Day</category>
       <category>Threat Intel</category>
     </item>
     <item>
@@ -914,17 +966,6 @@
       <category>Vulnerability</category>
       <category>Mobile</category>
       <category>AI Security</category>
-    </item>
-    <item>
-      <title>Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs</title>
-      <link>https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html</link>
-      <guid isPermaLink="true">https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html</guid>
-      <pubDate>Fri, 25 Dec 2026 17:35:40 GMT</pubDate>
-      <description>Source: Security Affairs / Source attributes: Italy / News / Secondary / Categories: Security, Data Breach, Threat Intel / Topics: Data Breach / Priority: High (78) / SOC: 67 / Confidence: High (72) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN attack activity, campaign priority, coherent attack event, target and impact context, primary references 1 / Summary: Nexi confirms a breach exposed payment card details, including some CVVs, but says only a small fraction of cards were affected. Nexi has confirmed that attackers gained unauthorized access to one of its systems and stole payment transaction data, including details linked to payment cards. The Italian payments group says the incident affects only a […] / Primary source: en.ilsole24ore.com https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC</description>
-      <source url="https://securityaffairs.com/">Security Affairs</source>
-      <category>Security</category>
-      <category>Data Breach</category>
-      <category>Threat Intel</category>
     </item>
     <item>
       <title>DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</title>
@@ -1145,13 +1186,13 @@
       <link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
       <guid isPermaLink="true">https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</guid>
       <pubDate>Tue, 22 Dec 2026 17:10:18 GMT</pubDate>
-      <description>Source: Cloudflare Security / Source attributes: Global / Vendor / Primary / Categories: Network, Security, Threat Intel, AI Security, Identity, Cloud, Incident Response, Application Security / Topics: AI Security, Identity, Cloud / Priority: High (68) / SOC: 44 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, campaign priority, coherent attack event, primary references 1 / Summary: Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them. / Primary source: Cloudflare Security https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/ / Primary source age: 0 days</description>
+      <description>Source: Cloudflare Security / Source attributes: Global / Vendor / Primary / Categories: Threat Intel, Network, Identity, AI Security, Security, Cloud, Incident Response, Application Security / Topics: Identity, AI Security, Cloud / Priority: High (68) / SOC: 44 / Confidence: High (100) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, campaign priority, coherent attack event, primary references 1 / Summary: Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them. / Primary source: Cloudflare Security https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/ / Primary source age: 0 days</description>
       <source url="https://blog.cloudflare.com/tag/security/">Cloudflare Security</source>
-      <category>Network</category>
-      <category>Security</category>
       <category>Threat Intel</category>
-      <category>AI Security</category>
+      <category>Network</category>
       <category>Identity</category>
+      <category>AI Security</category>
+      <category>Security</category>
       <category>Cloud</category>
       <category>Incident Response</category>
       <category>Application Security</category>
@@ -1200,36 +1241,6 @@
       <category>Malware</category>
       <category>Supply Chain</category>
       <category>Identity</category>
-    </item>
-    <item>
-      <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
-      <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</guid>
-      <pubDate>Sat, 19 Dec 2026 15:26:32 GMT</pubDate>
-      <description>Source: Bleeping Computer / Source attributes: United States / News / Secondary / Categories: Security, Malware, Threat Actor / Topics: Malware / Priority: High (64) / SOC: 49 / Confidence: Medium (66) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN attack activity, campaign priority, primary references 1 / Summary: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...] / Primary source: threatfox.abuse.ch https://threatfox.abuse.ch/ioc/2109387/</description>
-      <source url="https://www.bleepingcomputer.com/">Bleeping Computer</source>
-      <category>Security</category>
-      <category>Malware</category>
-      <category>Threat Actor</category>
-    </item>
-    <item>
-      <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</guid>
-      <pubDate>Fri, 25 Dec 2026 17:19:21 GMT</pubDate>
-      <description>Source: The HackersNews / Source attributes: United States / News / Secondary / Categories: Exploit, Patch, Cryptocurrency / Topics: Exploit / Priority: High (62) / SOC: 44 / Confidence: High (72) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, EN detection/analysis, campaign priority, coherent attack event, primary references 1 / Summary: Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. "Earlier this morning we detected a deposit processing bug that was exploited / Primary source: sec.gov https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm / Primary source age: 86 days</description>
-      <source url="https://thehackernews.com/">The HackersNews</source>
-      <category>Exploit</category>
-      <category>Patch</category>
-      <category>Cryptocurrency</category>
-    </item>
-    <item>
-      <title>ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants</title>
-      <link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</guid>
-      <pubDate>Tue, 22 Dec 2026 02:26:28 GMT</pubDate>
-      <description>Source: The HackersNews / Source attributes: United States / News / Secondary / Priority: High (62) / SOC: 44 / Confidence: High (72) / Focus: attack campaign / intrusion (rank 5) / Reference count: 1 / Reasons: focus: attack campaign / intrusion, campaign priority, coherent attack event, target and impact context, primary references 1 / Summary: Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of "unauthorized abuse" of customer application secrets. "As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity," Click said in an alert. "We are treating this matter as a high priority and are working / Primary source: status.clickdimensions.com https://status.clickdimensions.com/</description>
-      <source url="https://thehackernews.com/">The HackersNews</source>
     </item>
   </channel>
 </rss>
